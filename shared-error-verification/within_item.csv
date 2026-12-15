@@ -1,0 +1,5 @@
+model,total,valid,direct_pass,direct_pass_but_blind_repeats_error
+Qwen/Qwen2.5-1.5B-Instruct,144,144,144,131
+allenai/OLMo-2-0425-1B-Instruct,144,144,85,80
+mistralai/ministral-3b-2512,48,48,6,1
+qwen/qwen3-30b-a3b-instruct-2507,48,46,31,2

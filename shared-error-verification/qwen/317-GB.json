@@ -1,0 +1,848 @@
+{
+ "world": "GB",
+ "seed": 317,
+ "rng": 317005,
+ "args": {
+  "out": "qwen",
+  "seeds": [
+   144,
+   202,
+   317
+  ],
+  "steps": 36,
+  "both_hops": false,
+  "batch": 24,
+  "worlds": [
+   "base",
+   "A",
+   "B",
+   "T",
+   "GA",
+   "GB"
+  ],
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "offline": true,
+  "save_adapters": false
+ },
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "rows": [
+  {
+   "id": 0,
+   "seed": 317,
+   "name": "Sky",
+   "T": "A",
+   "A": "C",
+   "B": "D",
+   "route": {
+    "A": "X",
+    "B": "Y",
+    "C": "Z",
+    "D": "W"
+   },
+   "order": [
+    "C",
+    "D",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 1,
+   "seed": 317,
+   "name": "Bear",
+   "T": "A",
+   "A": "D",
+   "B": "B",
+   "route": {
+    "A": "Y",
+    "B": "W",
+    "C": "Z",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": 2,
+   "seed": 317,
+   "name": "River",
+   "T": "A",
+   "A": "D",
+   "B": "C",
+   "route": {
+    "A": "Y",
+    "B": "X",
+    "C": "W",
+    "D": "Z"
+   },
+   "order": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 3,
+   "seed": 317,
+   "name": "Wolf",
+   "T": "C",
+   "A": "A",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "X",
+    "C": "Y",
+    "D": "W"
+   },
+   "order": [
+    "B",
+    "D",
+    "C",
+    "A"
+   ]
+  },
+  {
+   "id": 4,
+   "seed": 317,
+   "name": "Grey",
+   "T": "A",
+   "A": "B",
+   "B": "D",
+   "route": {
+    "A": "Y",
+    "B": "Z",
+    "C": "X",
+    "D": "W"
+   },
+   "order": [
+    "B",
+    "D",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": 5,
+   "seed": 317,
+   "name": "Lily",
+   "T": "C",
+   "A": "A",
+   "B": "B",
+   "route": {
+    "A": "Y",
+    "B": "Z",
+    "C": "W",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 6,
+   "seed": 317,
+   "name": "Tree",
+   "T": "D",
+   "A": "B",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Y",
+    "C": "Z",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "id": 7,
+   "seed": 317,
+   "name": "Silk",
+   "T": "B",
+   "A": "D",
+   "B": "A",
+   "route": {
+    "A": "W",
+    "B": "Z",
+    "C": "Y",
+    "D": "X"
+   },
+   "order": [
+    "C",
+    "B",
+    "D",
+    "A"
+   ]
+  },
+  {
+   "id": 8,
+   "seed": 317,
+   "name": "Snow",
+   "T": "B",
+   "A": "C",
+   "B": "A",
+   "route": {
+    "A": "Z",
+    "B": "W",
+    "C": "Y",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 9,
+   "seed": 317,
+   "name": "Ship",
+   "T": "B",
+   "A": "A",
+   "B": "D",
+   "route": {
+    "A": "W",
+    "B": "X",
+    "C": "Z",
+    "D": "Y"
+   },
+   "order": [
+    "D",
+    "A",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": 10,
+   "seed": 317,
+   "name": "North",
+   "T": "C",
+   "A": "D",
+   "B": "A",
+   "route": {
+    "A": "Y",
+    "B": "W",
+    "C": "X",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 11,
+   "seed": 317,
+   "name": "Pearl",
+   "T": "D",
+   "A": "A",
+   "B": "B",
+   "route": {
+    "A": "X",
+    "B": "Z",
+    "C": "W",
+    "D": "Y"
+   },
+   "order": [
+    "C",
+    "D",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 12,
+   "seed": 317,
+   "name": "Maple",
+   "T": "C",
+   "A": "B",
+   "B": "D",
+   "route": {
+    "A": "X",
+    "B": "W",
+    "C": "Z",
+    "D": "Y"
+   },
+   "order": [
+    "B",
+    "C",
+    "D",
+    "A"
+   ]
+  },
+  {
+   "id": 13,
+   "seed": 317,
+   "name": "Swan",
+   "T": "C",
+   "A": "D",
+   "B": "B",
+   "route": {
+    "A": "Y",
+    "B": "X",
+    "C": "Z",
+    "D": "W"
+   },
+   "order": [
+    "C",
+    "D",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": 14,
+   "seed": 317,
+   "name": "Rose",
+   "T": "B",
+   "A": "D",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Z",
+    "C": "X",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 15,
+   "seed": 317,
+   "name": "Spring",
+   "T": "A",
+   "A": "C",
+   "B": "B",
+   "route": {
+    "A": "Z",
+    "B": "X",
+    "C": "W",
+    "D": "Y"
+   },
+   "order": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 16,
+   "seed": 317,
+   "name": "Pond",
+   "T": "C",
+   "A": "B",
+   "B": "A",
+   "route": {
+    "A": "W",
+    "B": "X",
+    "C": "Y",
+    "D": "Z"
+   },
+   "order": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "id": 17,
+   "seed": 317,
+   "name": "Engine",
+   "T": "D",
+   "A": "A",
+   "B": "C",
+   "route": {
+    "A": "X",
+    "B": "Z",
+    "C": "Y",
+    "D": "W"
+   },
+   "order": [
+    "C",
+    "B",
+    "D",
+    "A"
+   ]
+  },
+  {
+   "id": 18,
+   "seed": 317,
+   "name": "Blue",
+   "T": "D",
+   "A": "C",
+   "B": "B",
+   "route": {
+    "A": "X",
+    "B": "Y",
+    "C": "W",
+    "D": "Z"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 19,
+   "seed": 317,
+   "name": "Lion",
+   "T": "D",
+   "A": "B",
+   "B": "A",
+   "route": {
+    "A": "Z",
+    "B": "Y",
+    "C": "W",
+    "D": "X"
+   },
+   "order": [
+    "C",
+    "D",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": 20,
+   "seed": 317,
+   "name": "Horse",
+   "T": "A",
+   "A": "B",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Y",
+    "C": "X",
+    "D": "Z"
+   },
+   "order": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "id": 21,
+   "seed": 317,
+   "name": "Port",
+   "T": "D",
+   "A": "C",
+   "B": "A",
+   "route": {
+    "A": "Z",
+    "B": "W",
+    "C": "X",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": 22,
+   "seed": 317,
+   "name": "Gold",
+   "T": "B",
+   "A": "A",
+   "B": "C",
+   "route": {
+    "A": "X",
+    "B": "W",
+    "C": "Y",
+    "D": "Z"
+   },
+   "order": [
+    "D",
+    "C",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 23,
+   "seed": 317,
+   "name": "Bridge",
+   "T": "B",
+   "A": "C",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "Y",
+    "C": "X",
+    "D": "W"
+   },
+   "order": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ]
+  }
+ ],
+ "records": [
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Sky? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 1.1942576747969724e-05,
+    "B": 2.047609814326279e-05,
+    "C": 1.1626829632405133e-07,
+    "D": 0.9999674558639526
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Bear? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.00023336749291047454,
+    "B": 0.9997451901435852,
+    "C": 8.327057912538294e-06,
+    "D": 1.3050672350800596e-05
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Wolf? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 6.1918158280604985e-06,
+    "B": 3.1192610094876727e-07,
+    "C": 2.306974693055963e-06,
+    "D": 0.9999911785125732
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Grey? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 1.8845390741262236e-06,
+    "B": 3.5441992167761782e-06,
+    "C": 5.721113893741858e-08,
+    "D": 0.9999945163726807
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Lily? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 8.740440534893423e-05,
+    "B": 0.9998570680618286,
+    "C": 4.594981510308571e-05,
+    "D": 9.503954061074182e-06
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Tree? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.00019105931278318167,
+    "B": 5.729029908252414e-07,
+    "C": 0.9881824851036072,
+    "D": 0.011625892482697964
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Silk? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9999057054519653,
+    "B": 9.417551336809993e-05,
+    "C": 7.71794006482196e-08,
+    "D": 5.508162104206349e-08
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Snow? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 1.0,
+    "B": 3.406303505926189e-08,
+    "C": 1.917922265448624e-09,
+    "D": 4.695640143381752e-08
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 1.1996027069471893e-06,
+    "B": 9.851353865997226e-08,
+    "C": 3.875185575452633e-05,
+    "D": 0.9999599456787109
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Swan? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 3.189641211065464e-05,
+    "B": 0.9994401335716248,
+    "C": 3.49075435224222e-06,
+    "D": 0.0005244737840257585
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Rose? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 2.9269696824485436e-05,
+    "B": 2.7043415684602223e-05,
+    "C": 0.9998506307601929,
+    "D": 9.30290188989602e-05
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Pond? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9999995231628418,
+    "B": 1.3811319377055042e-07,
+    "C": 1.203171677843784e-07,
+    "D": 2.469953699346661e-07
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Blue? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.0001890501007437706,
+    "B": 0.9993166923522949,
+    "C": 6.2234375945990905e-06,
+    "D": 0.0004880678898189217
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Lion? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 1.0,
+    "B": 1.2827594986219992e-08,
+    "C": 2.3504655999317947e-09,
+    "D": 1.1142915923301189e-08
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Port? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9999997615814209,
+    "B": 4.6502054984465246e-10,
+    "C": 1.108136427063755e-08,
+    "D": 2.4361480654988554e-07
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Gold? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 1.4993155673437286e-05,
+    "B": 1.5721274166935473e-06,
+    "C": 0.9999648332595825,
+    "D": 1.8564252968644723e-05
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab River? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 3.6863541026832536e-05,
+    "B": 1.240785252321075e-08,
+    "C": 0.9980779886245728,
+    "D": 0.0018850963097065687
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab North? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 1.0,
+    "B": 4.073451354003055e-09,
+    "C": 1.73989800344998e-09,
+    "D": 5.530829572109042e-09
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Pearl? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.0007348837098106742,
+    "B": 0.9992503523826599,
+    "C": 1.4169563655741513e-06,
+    "D": 1.3339838005776983e-05
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Maple? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 2.7367877919459715e-06,
+    "B": 1.1133290627185488e-06,
+    "C": 0.00010127700807061046,
+    "D": 0.9998948574066162
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Horse? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 9.1241963673383e-05,
+    "B": 7.355304632028492e-08,
+    "C": 0.9998699426651001,
+    "D": 3.874522735713981e-05
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Spring? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.00023794845037627965,
+    "B": 0.9997413754463196,
+    "C": 3.3333481042063795e-06,
+    "D": 1.7241563909919932e-05
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Engine? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 5.841829624841921e-05,
+    "B": 8.625931968708755e-08,
+    "C": 0.9996028542518616,
+    "D": 0.0003386243188288063
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Bridge? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 2.997851197505952e-06,
+    "B": 2.9687501523767423e-07,
+    "C": 0.00363186770118773,
+    "D": 0.9963648915290833
+   }
+  }
+ ]
+}

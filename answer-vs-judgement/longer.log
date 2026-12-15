@@ -1,0 +1,26 @@
+4.3 loaded allenai/OLMo-2-0425-1B-Instruct 48d788eca847d4d7548f375ad03d3c9312f6139e NVIDIA GeForce RTX 4050 Laptop GPU
+4.3 judge
+5.6 judge 0 0.7067 0.583
+13.1 judge 20 0.72 0.417
+19.4 judge 40 0.7706 0.458
+25.3 judge 60 0.7301 0.417
+30.1 judge 80 0.5715 0.708
+35.4 judge 100 0.5929 0.708
+40.1 judge 120 0.8176 0.708
+44.3 judge 140 0.0194 1.0
+48.4 judge 160 0.0007 1.0
+53.6 judge 179 0.0079 1.0
+57.9 judge recall [('recall', 2), ('recall_A', 24), ('recall_T', 24)] /24
+8.0 loaded Qwen/Qwen2.5-1.5B-Instruct 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 NVIDIA GeForce RTX 4050 Laptop GPU
+8.1 judge
+9.7 judge 0 0.749 0.583
+15.8 judge 20 0.7046 0.5
+22.3 judge 40 0.7418 0.5
+26.9 judge 60 0.6828 0.667
+36.1 judge 80 0.2382 0.917
+45.1 judge 100 0.3048 0.875
+62.9 judge 120 0.0061 1.0
+86.4 judge 140 0.1019 0.958
+109.9 judge 160 0.0 1.0
+132.5 judge 179 0.0 1.0
+167.5 judge recall [('recall', 4), ('recall_A', 24), ('recall_T', 24)] /24

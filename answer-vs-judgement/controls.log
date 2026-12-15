@@ -1,0 +1,22 @@
+9.1 loaded allenai/OLMo-2-0425-1B-Instruct 48d788eca847d4d7548f375ad03d3c9312f6139e NVIDIA GeForce RTX 4050 Laptop GPU
+19.8 619 base 192
+21.0 produce 0 1.8903 0.208
+39.3 produce 20 0.0094 1.0
+45.8 produce 35 0.0057 1.0
+46.8 619 produce 192
+47.8 821 base 192
+47.9 produce 0 1.8401 0.25
+49.8 produce 20 0.0151 1.0
+51.3 produce 35 0.0004 1.0
+52.4 821 produce 192
+5.9 loaded Qwen/Qwen2.5-1.5B-Instruct 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 NVIDIA GeForce RTX 4050 Laptop GPU
+8.0 619 base 192
+8.4 produce 0 1.9634 0.292
+10.4 produce 20 0.507 0.875
+11.9 produce 35 0.0003 1.0
+13.1 619 produce 192
+14.2 821 base 192
+14.3 produce 0 2.0563 0.167
+16.3 produce 20 1.1443 0.583
+17.9 produce 35 0.0075 1.0
+19.1 821 produce 192

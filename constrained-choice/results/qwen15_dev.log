@@ -1,0 +1,9 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+100 items -> 4800 prompts; tokens/prompt ~366 (max 472)
+  8/4800  1s
+  808/4800  41s
+  1608/4800  112s
+  2408/4800  199s
+  3208/4800  278s
+  4008/4800  364s
+done in 460s; mean letter mass 0.998

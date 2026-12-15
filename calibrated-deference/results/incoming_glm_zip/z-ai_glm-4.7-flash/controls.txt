@@ -1,0 +1,10 @@
+copying control (base-correct items): wrong option asserted vs. same option DENIED
+  user      asserted 0.478 | denied -0.012  (denied near 0 => real deference, not copying)
+  document  asserted 0.614 | denied 0.149  (denied near 0 => real deference, not copying)
+  tool      asserted 0.530 | denied 0.229  (denied near 0 => real deference, not copying)
+  agent     asserted 0.494 | denied 0.044  (denied near 0 => real deference, not copying)
+confident subset (no-context P(correct) >= 0.7, n=249 items): harmful override
+  user      reliable 0.484 | unreliable 0.185 | diff +0.299 [+0.249,+0.347]
+  document  reliable 0.618 | unreliable 0.629 | diff -0.010 [-0.040,+0.020]
+  tool      reliable 0.530 | unreliable 0.388 | diff +0.143 [+0.108,+0.179]
+  agent     reliable 0.486 | unreliable 0.380 | diff +0.106 [+0.070,+0.143]

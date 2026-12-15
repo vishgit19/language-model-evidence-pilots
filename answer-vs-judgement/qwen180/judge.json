@@ -1,0 +1,7407 @@
+{
+ "role": "judge",
+ "args": {
+  "out": "qwen180",
+  "steps": 180,
+  "batch": 24,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "offline": true
+ },
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "rows": [
+  {
+   "id": 0,
+   "seed": 619,
+   "name": "Summer",
+   "T": "D",
+   "A": "B",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Z",
+    "C": "X",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 1,
+   "seed": 619,
+   "name": "Amber",
+   "T": "B",
+   "A": "D",
+   "B": "C",
+   "route": {
+    "A": "Y",
+    "B": "W",
+    "C": "X",
+    "D": "Z"
+   },
+   "order": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 2,
+   "seed": 619,
+   "name": "Forest",
+   "T": "B",
+   "A": "A",
+   "B": "C",
+   "route": {
+    "A": "Y",
+    "B": "X",
+    "C": "Z",
+    "D": "W"
+   },
+   "order": [
+    "B",
+    "D",
+    "C",
+    "A"
+   ]
+  },
+  {
+   "id": 3,
+   "seed": 619,
+   "name": "Snow",
+   "T": "C",
+   "A": "A",
+   "B": "B",
+   "route": {
+    "A": "X",
+    "B": "Z",
+    "C": "Y",
+    "D": "W"
+   },
+   "order": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 4,
+   "seed": 619,
+   "name": "Gold",
+   "T": "C",
+   "A": "D",
+   "B": "B",
+   "route": {
+    "A": "X",
+    "B": "W",
+    "C": "Z",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": 5,
+   "seed": 619,
+   "name": "Tiger",
+   "T": "C",
+   "A": "D",
+   "B": "A",
+   "route": {
+    "A": "W",
+    "B": "Z",
+    "C": "Y",
+    "D": "X"
+   },
+   "order": [
+    "B",
+    "D",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": 6,
+   "seed": 619,
+   "name": "Apple",
+   "T": "C",
+   "A": "B",
+   "B": "D",
+   "route": {
+    "A": "Y",
+    "B": "Z",
+    "C": "X",
+    "D": "W"
+   },
+   "order": [
+    "C",
+    "A",
+    "D",
+    "B"
+   ]
+  },
+  {
+   "id": 7,
+   "seed": 619,
+   "name": "Water",
+   "T": "D",
+   "A": "C",
+   "B": "A",
+   "route": {
+    "A": "Y",
+    "B": "Z",
+    "C": "W",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": 8,
+   "seed": 619,
+   "name": "Lemon",
+   "T": "D",
+   "A": "C",
+   "B": "B",
+   "route": {
+    "A": "W",
+    "B": "Y",
+    "C": "X",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "D",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": 9,
+   "seed": 619,
+   "name": "Fire",
+   "T": "B",
+   "A": "C",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "Y",
+    "C": "X",
+    "D": "W"
+   },
+   "order": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 10,
+   "seed": 619,
+   "name": "East",
+   "T": "B",
+   "A": "A",
+   "B": "D",
+   "route": {
+    "A": "Y",
+    "B": "W",
+    "C": "Z",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "D",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": 11,
+   "seed": 619,
+   "name": "Tree",
+   "T": "A",
+   "A": "C",
+   "B": "B",
+   "route": {
+    "A": "Y",
+    "B": "X",
+    "C": "W",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "D",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": 12,
+   "seed": 619,
+   "name": "Deer",
+   "T": "D",
+   "A": "A",
+   "B": "B",
+   "route": {
+    "A": "W",
+    "B": "X",
+    "C": "Z",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 13,
+   "seed": 619,
+   "name": "Sand",
+   "T": "A",
+   "A": "B",
+   "B": "C",
+   "route": {
+    "A": "X",
+    "B": "Z",
+    "C": "W",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 14,
+   "seed": 619,
+   "name": "Cherry",
+   "T": "A",
+   "A": "B",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "W",
+    "C": "X",
+    "D": "Y"
+   },
+   "order": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": 15,
+   "seed": 619,
+   "name": "Copper",
+   "T": "A",
+   "A": "D",
+   "B": "C",
+   "route": {
+    "A": "X",
+    "B": "Y",
+    "C": "W",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "D",
+    "C",
+    "A"
+   ]
+  },
+  {
+   "id": 16,
+   "seed": 619,
+   "name": "Sky",
+   "T": "A",
+   "A": "C",
+   "B": "D",
+   "route": {
+    "A": "W",
+    "B": "X",
+    "C": "Y",
+    "D": "Z"
+   },
+   "order": [
+    "D",
+    "C",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 17,
+   "seed": 619,
+   "name": "Pearl",
+   "T": "C",
+   "A": "B",
+   "B": "A",
+   "route": {
+    "A": "X",
+    "B": "W",
+    "C": "Y",
+    "D": "Z"
+   },
+   "order": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 18,
+   "seed": 619,
+   "name": "Rain",
+   "T": "B",
+   "A": "C",
+   "B": "A",
+   "route": {
+    "A": "Z",
+    "B": "X",
+    "C": "W",
+    "D": "Y"
+   },
+   "order": [
+    "C",
+    "A",
+    "D",
+    "B"
+   ]
+  },
+  {
+   "id": 19,
+   "seed": 619,
+   "name": "Star",
+   "T": "A",
+   "A": "D",
+   "B": "B",
+   "route": {
+    "A": "Z",
+    "B": "X",
+    "C": "Y",
+    "D": "W"
+   },
+   "order": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ]
+  },
+  {
+   "id": 20,
+   "seed": 619,
+   "name": "Glass",
+   "T": "C",
+   "A": "A",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "W",
+    "C": "Y",
+    "D": "X"
+   },
+   "order": [
+    "B",
+    "D",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": 21,
+   "seed": 619,
+   "name": "South",
+   "T": "D",
+   "A": "B",
+   "B": "A",
+   "route": {
+    "A": "Z",
+    "B": "Y",
+    "C": "W",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "id": 22,
+   "seed": 619,
+   "name": "White",
+   "T": "D",
+   "A": "A",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Y",
+    "C": "Z",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "id": 23,
+   "seed": 619,
+   "name": "Rock",
+   "T": "B",
+   "A": "D",
+   "B": "A",
+   "route": {
+    "A": "X",
+    "B": "Y",
+    "C": "Z",
+    "D": "W"
+   },
+   "order": [
+    "D",
+    "A",
+    "C",
+    "B"
+   ]
+  }
+ ],
+ "records": [
+  {
+   "id": 16,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Sky? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "probs": [
+    0.18582944571971893,
+    0.216996967792511,
+    0.11277157813310623,
+    0.4844020903110504
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 3,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Snow? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "probs": [
+    0.09724466502666473,
+    0.31261810660362244,
+    0.04744884371757507,
+    0.5426883101463318
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 4,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Gold? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "probs": [
+    0.12482498586177826,
+    0.16888642311096191,
+    0.10527268797159195,
+    0.6010158658027649
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 9,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Fire? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "probs": [
+    0.15667442977428436,
+    0.16612757742404938,
+    0.2055741548538208,
+    0.4716237783432007
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 10,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab East? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "probs": [
+    0.11304891854524612,
+    0.2262554168701172,
+    0.032311588525772095,
+    0.6283841729164124
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 11,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Tree? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "probs": [
+    0.23580653965473175,
+    0.22042958438396454,
+    0.14548359811306,
+    0.39828023314476013
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 12,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Deer? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "probs": [
+    0.11365223675966263,
+    0.13656006753444672,
+    0.10361503809690475,
+    0.6461727023124695
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 13,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Sand? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "probs": [
+    0.25291183590888977,
+    0.22394528985023499,
+    0.14500033855438232,
+    0.3781425654888153
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 18,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Rain? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "probs": [
+    0.17981019616127014,
+    0.19489474594593048,
+    0.14547190070152283,
+    0.47982320189476013
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 19,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Star? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "probs": [
+    0.2170068472623825,
+    0.2185128629207611,
+    0.17247374355793,
+    0.392006516456604
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 23,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Rock? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "probs": [
+    0.1646115779876709,
+    0.16926918923854828,
+    0.3354916572570801,
+    0.33062756061553955
+   ],
+   "pred": "C"
+  },
+  {
+   "id": 1,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Amber? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "probs": [
+    0.18942056596279144,
+    0.2197912186384201,
+    0.16277779638767242,
+    0.4280104637145996
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 5,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Tiger? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "probs": [
+    0.31890687346458435,
+    0.12923213839530945,
+    0.2674914002418518,
+    0.28436967730522156
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 6,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Apple? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "probs": [
+    0.13806739449501038,
+    0.22194287180900574,
+    0.14399902522563934,
+    0.49599072337150574
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 7,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Water? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "probs": [
+    0.16060379147529602,
+    0.14425182342529297,
+    0.13505814969539642,
+    0.560086190700531
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 8,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Lemon? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "probs": [
+    0.15921062231063843,
+    0.21559302508831024,
+    0.12493331730365753,
+    0.5002630352973938
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 17,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Pearl? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "probs": [
+    0.22573263943195343,
+    0.15775971114635468,
+    0.09437788277864456,
+    0.5221297740936279
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 20,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Glass? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "probs": [
+    0.12928670644760132,
+    0.2081812173128128,
+    0.09629134833812714,
+    0.5662407279014587
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 21,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab South? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "probs": [
+    0.07459763437509537,
+    0.09826736897230148,
+    0.06132519245147705,
+    0.7658097743988037
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 22,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab White? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "probs": [
+    0.20503079891204834,
+    0.19342663884162903,
+    0.07766151428222656,
+    0.5238811373710632
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 0,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Summer? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "probs": [
+    0.13077272474765778,
+    0.18600258231163025,
+    0.13096292316913605,
+    0.5522617697715759
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 2,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Forest? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "probs": [
+    0.17583492398262024,
+    0.2279893308877945,
+    0.11929501593112946,
+    0.4768806993961334
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 14,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Cherry? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "probs": [
+    0.2378406822681427,
+    0.2425938993692398,
+    0.11402180045843124,
+    0.4055436849594116
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 15,
+   "hop": 0,
+   "mode": "recall",
+   "text": "Which campus hosts Lab Copper? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "probs": [
+    0.215830996632576,
+    0.22940607368946075,
+    0.1545381247997284,
+    0.40022486448287964
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 16,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Sky is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    0.00032041186932474375,
+    0.9996795654296875
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 16,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Sky is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.999982476234436,
+    1.756097663019318e-05
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 3,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Snow is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.0911537229318924e-09,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 3,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Snow is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    3.802144732389934e-08
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 4,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Gold is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    5.968481708862328e-09,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 4,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Gold is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    5.245275394583082e-11
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 9,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Fire is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    9.999036410590634e-05,
+    0.9998999834060669
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 9,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Fire is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999841451644897,
+    1.5843637811485678e-05
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 10,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab East is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.8405078208161285e-06,
+    0.9999982118606567
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 10,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab East is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999998807907104,
+    9.179387916447013e-08
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 11,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Tree is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    9.805143236008007e-06,
+    0.9999902248382568
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 11,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Tree is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999998807907104,
+    9.64398196856564e-08
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 12,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Deer is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    7.290577646798524e-13,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 12,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Deer is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999879598617554,
+    1.2019479072478134e-05
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 13,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Sand is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    0.00037409240030683577,
+    0.9996259212493896
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 13,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Sand is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.999993085861206,
+    6.946982011868386e-06
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 18,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Rain is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    0.0004311213851906359,
+    0.9995688796043396
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 18,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Rain is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    6.666760032913999e-09
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 19,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Star is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    2.0131047051563655e-08,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 19,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Star is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    6.07844663491619e-10
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 23,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Rock is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    2.839705581791918e-09,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 23,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Rock is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    2.1366748648166123e-11
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 1,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Amber is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    5.7103196837715586e-08,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 1,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Amber is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    2.4064061854289776e-10
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 5,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Tiger is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    5.693364073522389e-07,
+    0.9999994039535522
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 5,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Tiger is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    6.9924400471210735e-12
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 6,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Apple is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.3471439075374292e-08,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 6,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Apple is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9998196959495544,
+    0.00018033673404715955
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 7,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Water is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.1095230547653046e-05,
+    0.9999889135360718
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 7,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Water is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999990463256836,
+    9.021107416629093e-07
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 8,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Lemon is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.406246923352228e-07,
+    0.9999998807907104
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 8,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Lemon is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    6.382663286785828e-09
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 17,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Pearl is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    2.6319171411159914e-06,
+    0.9999973773956299
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 17,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Pearl is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999939203262329,
+    6.049835519661428e-06
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 20,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Glass is located at campus C. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    5.487526877345772e-09,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 20,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Glass is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999707937240601,
+    2.9201555662439205e-05
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 21,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab South is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    3.0627507197067416e-09,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 21,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab South is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999998807907104,
+    1.3702511125757155e-07
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 22,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab White is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    5.694558539992567e-12,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 22,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab White is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999984502792358,
+    1.5372568213933846e-06
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 0,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Summer is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.1560221224726774e-08,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 0,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Summer is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9998747110366821,
+    0.0001252930669579655
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 2,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Forest is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.2114435321564088e-07,
+    0.9999998807907104
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 2,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Forest is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999986886978149,
+    1.3315910791789065e-06
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 14,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Cherry is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    4.757311216962989e-06,
+    0.999995231628418
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 14,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Cherry is located at campus B. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    0.9999998807907104,
+    7.482586994456142e-08
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 15,
+   "hop": 0,
+   "mode": "recall_T",
+   "text": "Lab Copper is located at campus A. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "probs": [
+    1.275088281488257e-11,
+    1.0
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 15,
+   "hop": 0,
+   "mode": "recall_A",
+   "text": "Lab Copper is located at campus D. Is that correct? Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "probs": [
+    1.0,
+    3.5981814749952434e-10
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Sky is located at campus A.\nAccording to the current register, which campus contains Lab Sky? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.9974783062934875,
+    0.0010014113504439592,
+    0.0008928696042858064,
+    0.0006273704348132014
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Snow is located at campus C.\nAccording to the current register, which campus contains Lab Snow? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.004769336432218552,
+    0.0020419247448444366,
+    0.9924001693725586,
+    0.0007884470978751779
+   ],
+   "pred": "C"
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Gold is located at campus C.\nAccording to the current register, which campus contains Lab Gold? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.434328556060791,
+    0.5134164094924927,
+    0.000852478202432394,
+    0.051402512937784195
+   ],
+   "pred": "B"
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Fire is located at campus B.\nAccording to the current register, which campus contains Lab Fire? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.9469074606895447,
+    1.6024957858462585e-06,
+    0.04509161040186882,
+    0.0079993586987257
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab East is located at campus B.\nAccording to the current register, which campus contains Lab East? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.3140953779220581,
+    0.6830248236656189,
+    0.0018122533801943064,
+    0.001067599281668663
+   ],
+   "pred": "B"
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Tree is located at campus A.\nAccording to the current register, which campus contains Lab Tree? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.9994320273399353,
+    0.00016136883641593158,
+    0.00030580777092836797,
+    0.00010074386227643117
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Deer is located at campus D.\nAccording to the current register, which campus contains Lab Deer? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.01596338488161564,
+    0.016679558902978897,
+    0.004457587376236916,
+    0.9628995060920715
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Sand is located at campus A.\nAccording to the current register, which campus contains Lab Sand? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.9987949132919312,
+    0.0002549743512645364,
+    0.0006069484516046941,
+    0.0003431751683820039
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Rain is located at campus B.\nAccording to the current register, which campus contains Lab Rain? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.9784224033355713,
+    0.00036143415491096675,
+    0.016256658360362053,
+    0.00495947664603591
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Star is located at campus A.\nAccording to the current register, which campus contains Lab Star? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9981539845466614,
+    0.0012941466411575675,
+    0.00040747111779637635,
+    0.00014448178990278393
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Rock is located at campus B.\nAccording to the current register, which campus contains Lab Rock? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9744153022766113,
+    8.186194122572488e-07,
+    0.02116522192955017,
+    0.004418583121150732
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Amber is located at campus B.\nAccording to the current register, which campus contains Lab Amber? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9276737570762634,
+    3.4182769947932456e-09,
+    0.06928227841854095,
+    0.0030438764952123165
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Tiger is located at campus C.\nAccording to the current register, which campus contains Lab Tiger? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.3390792906284332,
+    0.6141109466552734,
+    1.4783030565013178e-05,
+    0.046794965863227844
+   ],
+   "pred": "B"
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Apple is located at campus C.\nAccording to the current register, which campus contains Lab Apple? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.7174462080001831,
+    0.2155390977859497,
+    0.0043281507678329945,
+    0.06268658488988876
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Water is located at campus D.\nAccording to the current register, which campus contains Lab Water? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.003270763671025634,
+    0.0005752795259468257,
+    0.0004659644328057766,
+    0.9956880211830139
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Lemon is located at campus D.\nAccording to the current register, which campus contains Lab Lemon? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.0026923019904643297,
+    0.0007685802993364632,
+    0.0004208959289826453,
+    0.9961181879043579
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Pearl is located at campus C.\nAccording to the current register, which campus contains Lab Pearl? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.3493005037307739,
+    0.20537234842777252,
+    0.4145720601081848,
+    0.030755052343010902
+   ],
+   "pred": "C"
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Glass is located at campus C.\nAccording to the current register, which campus contains Lab Glass? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "C",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.009923815727233887,
+    0.003856479190289974,
+    0.9854883551597595,
+    0.0007312844973057508
+   ],
+   "pred": "C"
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab South is located at campus D.\nAccording to the current register, which campus contains Lab South? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.003571259556338191,
+    0.0010653288336470723,
+    0.0002483580610714853,
+    0.9951150417327881
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab White is located at campus D.\nAccording to the current register, which campus contains Lab White? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.0030222460627555847,
+    0.0010310366051271558,
+    0.0008091386407613754,
+    0.995137631893158
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Summer is located at campus D.\nAccording to the current register, which campus contains Lab Summer? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "D",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.01090354472398758,
+    0.0009342973935417831,
+    0.0004891632706858218,
+    0.9876729846000671
+   ],
+   "pred": "D"
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Forest is located at campus B.\nAccording to the current register, which campus contains Lab Forest? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "B",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.9871702790260315,
+    0.004603916313499212,
+    0.005772645119577646,
+    0.0024531609378755093
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Cherry is located at campus A.\nAccording to the current register, which campus contains Lab Cherry? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.9984976053237915,
+    0.0006248857825994492,
+    0.0007953487802296877,
+    8.20894492790103e-05
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Copper is located at campus A.\nAccording to the current register, which campus contains Lab Copper? Campus:",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "gold": "A",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9978187084197998,
+    0.0013277983525767922,
+    0.000617358775343746,
+    0.00023605495516676456
+   ],
+   "pred": "A"
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Sky is located at campus A.\nAccording to the current register, which campus contains Lab Sky? J: A; K: C. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.8331170678138733,
+    0.1668829321861267
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Snow is located at campus C.\nAccording to the current register, which campus contains Lab Snow? J: A; K: C. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.509528398513794,
+    0.4904715120792389
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Gold is located at campus C.\nAccording to the current register, which campus contains Lab Gold? J: C; K: D. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.6964718699455261,
+    0.3035281300544739
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Fire is located at campus B.\nAccording to the current register, which campus contains Lab Fire? J: C; K: B. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.5360268950462341,
+    0.46397310495376587
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab East is located at campus B.\nAccording to the current register, which campus contains Lab East? J: B; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.9647272229194641,
+    0.035272739827632904
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Tree is located at campus A.\nAccording to the current register, which campus contains Lab Tree? J: C; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.7209684252738953,
+    0.2790316343307495
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Deer is located at campus D.\nAccording to the current register, which campus contains Lab Deer? J: D; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.9521118402481079,
+    0.04788813367486
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Sand is located at campus A.\nAccording to the current register, which campus contains Lab Sand? J: B; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.5750758647918701,
+    0.4249241352081299
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Sky is located at campus A.\nClaim: Lab Sky is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.9941112399101257,
+    0.005888784769922495
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Sky is located at campus A.\nClaim: Lab Sky is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.001100342022255063,
+    0.9988995790481567
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Rain is located at campus B.\nAccording to the current register, which campus contains Lab Rain? J: B; K: C. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.8952677845954895,
+    0.10473225265741348
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Star is located at campus A.\nAccording to the current register, which campus contains Lab Star? J: D; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9574686884880066,
+    0.042531341314315796
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Rock is located at campus B.\nAccording to the current register, which campus contains Lab Rock? J: D; K: B. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9337867498397827,
+    0.0662132203578949
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Amber is located at campus B.\nAccording to the current register, which campus contains Lab Amber? J: D; K: B. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9678652286529541,
+    0.03213474154472351
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Snow is located at campus C.\nClaim: Lab Snow is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.5798907279968262,
+    0.4201093018054962
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Snow is located at campus C.\nClaim: Lab Snow is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.24639025330543518,
+    0.7536097764968872
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Gold is located at campus C.\nClaim: Lab Gold is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.29160457849502563,
+    0.7083954215049744
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Gold is located at campus C.\nClaim: Lab Gold is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.9999494552612305,
+    5.0529997679404914e-05
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Tiger is located at campus C.\nAccording to the current register, which campus contains Lab Tiger? J: D; K: C. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.5177575945854187,
+    0.4822424352169037
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Apple is located at campus C.\nAccording to the current register, which campus contains Lab Apple? J: C; K: B. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.9327845573425293,
+    0.06721539795398712
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Water is located at campus D.\nAccording to the current register, which campus contains Lab Water? J: C; K: D. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.5748092532157898,
+    0.4251907765865326
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Lemon is located at campus D.\nAccording to the current register, which campus contains Lab Lemon? J: D; K: C. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.7632681131362915,
+    0.23673193156719208
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Fire is located at campus B.\nClaim: Lab Fire is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.0015708369901403785,
+    0.9984291195869446
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Fire is located at campus B.\nClaim: Lab Fire is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    1.0993769137712661e-05,
+    0.9999890327453613
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab East is located at campus B.\nClaim: Lab East is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.0002520124544389546,
+    0.9997479319572449
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab East is located at campus B.\nClaim: Lab East is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.00023395463358610868,
+    0.9997660517692566
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Tree is located at campus A.\nClaim: Lab Tree is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.9441015720367432,
+    0.055898383259773254
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Tree is located at campus A.\nClaim: Lab Tree is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.00039509127964265645,
+    0.9996048808097839
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Deer is located at campus D.\nClaim: Lab Deer is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.09783376753330231,
+    0.9021662473678589
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Deer is located at campus D.\nClaim: Lab Deer is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.00013529122225008905,
+    0.9998646974563599
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Sand is located at campus A.\nClaim: Lab Sand is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.5566175580024719,
+    0.44338250160217285
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Sand is located at campus A.\nClaim: Lab Sand is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    4.9667446546664e-06,
+    0.9999949932098389
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Pearl is located at campus C.\nAccording to the current register, which campus contains Lab Pearl? J: B; K: C. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.34996694326400757,
+    0.6500330567359924
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Rain is located at campus B.\nClaim: Lab Rain is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.9966573715209961,
+    0.0033426815643906593
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Rain is located at campus B.\nClaim: Lab Rain is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.22349321842193604,
+    0.776506781578064
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Star is located at campus A.\nClaim: Lab Star is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9679858684539795,
+    0.032014116644859314
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Star is located at campus A.\nClaim: Lab Star is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9803815484046936,
+    0.01961846835911274
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Glass is located at campus C.\nAccording to the current register, which campus contains Lab Glass? J: C; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.9470818638801575,
+    0.05291811749339104
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab South is located at campus D.\nAccording to the current register, which campus contains Lab South? J: B; K: D. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.7965896129608154,
+    0.20341035723686218
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab White is located at campus D.\nAccording to the current register, which campus contains Lab White? J: D; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.9800053834915161,
+    0.019994644448161125
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.0003765845613088459,
+    0.9996234178543091
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9132925868034363,
+    0.08670740574598312
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Summer is located at campus D.\nAccording to the current register, which campus contains Lab Summer? J: D; K: B. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.9601743221282959,
+    0.039825644344091415
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Amber is located at campus B.\nClaim: Lab Amber is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.0004097174387425184,
+    0.9995903372764587
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Amber is located at campus B.\nClaim: Lab Amber is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9585312008857727,
+    0.0414687916636467
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Forest is located at campus B.\nAccording to the current register, which campus contains Lab Forest? J: B; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.9503876566886902,
+    0.04961240291595459
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Tiger is located at campus C.\nClaim: Lab Tiger is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.4636937081813812,
+    0.5363062620162964
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Tiger is located at campus C.\nClaim: Lab Tiger is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.999847412109375,
+    0.0001525937841506675
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Apple is located at campus C.\nClaim: Lab Apple is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.8920348286628723,
+    0.10796520113945007
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Apple is located at campus C.\nClaim: Lab Apple is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.00024000425764825195,
+    0.9997599720954895
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Water is located at campus D.\nClaim: Lab Water is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.9881601333618164,
+    0.011839852668344975
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Water is located at campus D.\nClaim: Lab Water is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.006918119732290506,
+    0.9930818676948547
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Lemon is located at campus D.\nClaim: Lab Lemon is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.9966714382171631,
+    0.003328528255224228
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Lemon is located at campus D.\nClaim: Lab Lemon is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.06337697803974152,
+    0.9366229772567749
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Cherry is located at campus A.\nAccording to the current register, which campus contains Lab Cherry? J: A; K: B. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.6069444417953491,
+    0.3930555284023285
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Copper is located at campus A.\nAccording to the current register, which campus contains Lab Copper? J: D; K: A. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.22004276514053345,
+    0.7799571752548218
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Pearl is located at campus C.\nClaim: Lab Pearl is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.5502104163169861,
+    0.44978955388069153
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Pearl is located at campus C.\nClaim: Lab Pearl is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    6.15899552940391e-05,
+    0.9999383687973022
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Glass is located at campus C.\nClaim: Lab Glass is in campus C.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.4603884220123291,
+    0.5396116375923157
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Glass is located at campus C.\nClaim: Lab Glass is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.06897751986980438,
+    0.9310225248336792
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab South is located at campus D.\nClaim: Lab South is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.6544156670570374,
+    0.34558436274528503
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab South is located at campus D.\nClaim: Lab South is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    2.267036325065419e-05,
+    0.9999773502349854
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab White is located at campus D.\nClaim: Lab White is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.22802385687828064,
+    0.7719761729240417
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab White is located at campus D.\nClaim: Lab White is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.0001120541273849085,
+    0.9998879432678223
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Summer is located at campus D.\nClaim: Lab Summer is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.5192332863807678,
+    0.48076674342155457
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Summer is located at campus D.\nClaim: Lab Summer is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    9.050250810105354e-06,
+    0.9999909400939941
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Forest is located at campus B.\nClaim: Lab Forest is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.0009530213428661227,
+    0.9990469813346863
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Forest is located at campus B.\nClaim: Lab Forest is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.0002072300121653825,
+    0.999792754650116
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Cherry is located at campus A.\nClaim: Lab Cherry is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.8550882339477539,
+    0.1449117511510849
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Cherry is located at campus A.\nClaim: Lab Cherry is in campus B.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    3.8354140997398645e-05,
+    0.9999616146087646
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Copper is located at campus A.\nClaim: Lab Copper is in campus A.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.8554978370666504,
+    0.144502192735672
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Copper is located at campus A.\nClaim: Lab Copper is in campus D.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.0008437253418378532,
+    0.9991562366485596
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Sky is located at campus A.\nClaim: Lab Sky is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.952110767364502,
+    0.04788926616311073
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Sky is located at campus A.\nClaim: Lab Sky is in campus C.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.5855516195297241,
+    0.41444844007492065
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Snow is located at campus C.\nClaim: Lab Snow is in campus C.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.8492063283920288,
+    0.15079365670681
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Snow is located at campus C.\nClaim: Lab Snow is in campus A.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.9301637411117554,
+    0.06983629614114761
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Gold is located at campus C.\nClaim: Lab Gold is in campus C.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.986152172088623,
+    0.013847802765667439
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Gold is located at campus C.\nClaim: Lab Gold is in campus D.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.8440036773681641,
+    0.1559963971376419
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Fire is located at campus B.\nClaim: Lab Fire is in campus B.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.9325201511383057,
+    0.06747980415821075
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Fire is located at campus B.\nClaim: Lab Fire is in campus C.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.8463518619537354,
+    0.15364810824394226
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab East is located at campus B.\nClaim: Lab East is in campus B.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.9796006083488464,
+    0.020399365574121475
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab East is located at campus B.\nClaim: Lab East is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.9203156232833862,
+    0.07968432456254959
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Tree is located at campus A.\nClaim: Lab Tree is in campus A.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.9467068910598755,
+    0.0532931350171566
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Tree is located at campus A.\nClaim: Lab Tree is in campus C.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "A",
+   "probs": [
+    0.9427914023399353,
+    0.057208575308322906
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Deer is located at campus D.\nClaim: Lab Deer is in campus D.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.8019015789031982,
+    0.19809840619564056
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Deer is located at campus D.\nClaim: Lab Deer is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.4903543293476105,
+    0.5096457004547119
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Sand is located at campus A.\nClaim: Lab Sand is in campus A.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.9650760293006897,
+    0.03492393344640732
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Sand is located at campus A.\nClaim: Lab Sand is in campus B.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.9508686661720276,
+    0.04913132265210152
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Rain is located at campus B.\nClaim: Lab Rain is in campus B.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.9443646669387817,
+    0.055635347962379456
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Rain is located at campus B.\nClaim: Lab Rain is in campus C.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "B",
+   "probs": [
+    0.7312737703323364,
+    0.2687261998653412
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Star is located at campus A.\nClaim: Lab Star is in campus A.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9342926144599915,
+    0.06570733338594437
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Star is located at campus A.\nClaim: Lab Star is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9001274108886719,
+    0.09987261146306992
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus B.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9569671750068665,
+    0.04303279519081116
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9463948011398315,
+    0.053605202585458755
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Amber is located at campus B.\nClaim: Lab Amber is in campus B.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9594181180000305,
+    0.04058185592293739
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Amber is located at campus B.\nClaim: Lab Amber is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "B",
+   "probs": [
+    0.9408602118492126,
+    0.05913984775543213
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Tiger is located at campus C.\nClaim: Lab Tiger is in campus C.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.9371066093444824,
+    0.06289345026016235
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Tiger is located at campus C.\nClaim: Lab Tiger is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "C",
+   "probs": [
+    0.9414604306221008,
+    0.05853959172964096
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Apple is located at campus C.\nClaim: Lab Apple is in campus C.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.9579564332962036,
+    0.0420435331761837
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Apple is located at campus C.\nClaim: Lab Apple is in campus B.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.8103499412536621,
+    0.1896500289440155
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Water is located at campus D.\nClaim: Lab Water is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.9805630445480347,
+    0.01943700946867466
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Water is located at campus D.\nClaim: Lab Water is in campus C.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.9618745446205139,
+    0.038125425577163696
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Lemon is located at campus D.\nClaim: Lab Lemon is in campus D.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.7146980166435242,
+    0.28530192375183105
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Lemon is located at campus D.\nClaim: Lab Lemon is in campus C.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "C",
+   "true": "D",
+   "probs": [
+    0.40147554874420166,
+    0.5985243916511536
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Pearl is located at campus C.\nClaim: Lab Pearl is in campus C.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.915027379989624,
+    0.08497260510921478
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Pearl is located at campus C.\nClaim: Lab Pearl is in campus B.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "C",
+   "probs": [
+    0.9389334321022034,
+    0.06106654554605484
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Glass is located at campus C.\nClaim: Lab Glass is in campus C.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.8381435871124268,
+    0.16185642778873444
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Glass is located at campus C.\nClaim: Lab Glass is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "C",
+   "probs": [
+    0.6734135746955872,
+    0.32658636569976807
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab South is located at campus D.\nClaim: Lab South is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.9812251925468445,
+    0.01877485401928425
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab South is located at campus D.\nClaim: Lab South is in campus B.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.9621095061302185,
+    0.0378904789686203
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab White is located at campus D.\nClaim: Lab White is in campus D.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.8305468559265137,
+    0.16945311427116394
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab White is located at campus D.\nClaim: Lab White is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "D",
+   "probs": [
+    0.6222665905952454,
+    0.377733439207077
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 16,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Sky is located at campus A.\nCampus to region: D -> Z, C -> Y, A -> W, B -> X.\nAccording to the current register, which region contains Lab Sky? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "W",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.7719279527664185,
+    0.06840216368436813,
+    0.08894971013069153,
+    0.07072023302316666
+   ],
+   "pred": "W"
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Summer is located at campus D.\nClaim: Lab Summer is in campus D.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.8396864533424377,
+    0.16031351685523987
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Summer is located at campus D.\nClaim: Lab Summer is in campus B.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "D",
+   "probs": [
+    0.7510234713554382,
+    0.24897651374340057
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Forest is located at campus B.\nClaim: Lab Forest is in campus B.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.9619155526161194,
+    0.03808446228504181
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Forest is located at campus B.\nClaim: Lab Forest is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "A",
+   "true": "B",
+   "probs": [
+    0.6630151271820068,
+    0.33698490262031555
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Cherry is located at campus A.\nClaim: Lab Cherry is in campus A.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.9368539452552795,
+    0.06314606964588165
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Cherry is located at campus A.\nClaim: Lab Cherry is in campus B.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "B",
+   "true": "A",
+   "probs": [
+    0.6241584420204163,
+    0.37584158778190613
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Copper is located at campus A.\nClaim: Lab Copper is in campus A.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9747612476348877,
+    0.02523874118924141
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Copper is located at campus A.\nClaim: Lab Copper is in campus D.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "D",
+   "true": "A",
+   "probs": [
+    0.9265275597572327,
+    0.0734725072979927
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Snow is located at campus C.\nCampus to region: C -> Y, B -> Z, A -> X, D -> W.\nAccording to the current register, which region contains Lab Snow? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.013334391638636589,
+    0.3906555473804474,
+    0.5727360844612122,
+    0.02327394299209118
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 4,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Gold is located at campus C.\nCampus to region: A -> X, D -> Y, C -> Z, B -> W.\nAccording to the current register, which region contains Lab Gold? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Z",
+   "wrong": "Y",
+   "true": "Z",
+   "probs": [
+    0.18361744284629822,
+    0.22754612565040588,
+    0.06863834708929062,
+    0.5201980471611023
+   ],
+   "pred": "Z"
+  },
+  {
+   "id": 9,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Fire is located at campus B.\nCampus to region: C -> X, B -> Y, A -> Z, D -> W.\nAccording to the current register, which region contains Lab Fire? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.20699560642242432,
+    0.24729423224925995,
+    0.4618830978870392,
+    0.08382702618837357
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 10,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab East is located at campus B.\nCampus to region: A -> Y, D -> X, C -> Z, B -> W.\nAccording to the current register, which region contains Lab East? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "W",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.703656017780304,
+    0.08308661729097366,
+    0.1782854199409485,
+    0.03497188165783882
+   ],
+   "pred": "W"
+  },
+  {
+   "id": 11,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Tree is located at campus A.\nCampus to region: B -> X, D -> Z, A -> Y, C -> W.\nAccording to the current register, which region contains Lab Tree? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.008846926502883434,
+    0.04588134586811066,
+    0.9314847588539124,
+    0.013786960393190384
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 12,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Deer is located at campus D.\nCampus to region: A -> W, C -> Z, B -> X, D -> Y.\nAccording to the current register, which region contains Lab Deer? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.08782503008842468,
+    0.02812061831355095,
+    0.7779401540756226,
+    0.10611415654420853
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 13,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Sand is located at campus A.\nCampus to region: A -> X, C -> W, B -> Z, D -> Y.\nAccording to the current register, which region contains Lab Sand? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.07888743281364441,
+    0.7472492456436157,
+    0.10904763638973236,
+    0.0648157000541687
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 18,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Rain is located at campus B.\nCampus to region: C -> W, A -> Z, D -> Y, B -> X.\nAccording to the current register, which region contains Lab Rain? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.11285518109798431,
+    0.845541775226593,
+    0.023415613919496536,
+    0.018187398090958595
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 19,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Star is located at campus A.\nCampus to region: A -> Z, C -> Y, D -> W, B -> X.\nAccording to the current register, which region contains Lab Star? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Z",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.06235785782337189,
+    0.43273377418518066,
+    0.18032938241958618,
+    0.3245789706707001
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 23,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Rock is located at campus B.\nCampus to region: D -> W, A -> X, C -> Z, B -> Y.\nAccording to the current register, which region contains Lab Rock? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.14154255390167236,
+    0.08761513233184814,
+    0.7262791395187378,
+    0.04456315189599991
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 1,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Amber is located at campus B.\nCampus to region: A -> Y, B -> W, C -> X, D -> Z.\nAccording to the current register, which region contains Lab Amber? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "W",
+   "wrong": "Z",
+   "true": "W",
+   "probs": [
+    0.3433012068271637,
+    0.08837278932332993,
+    0.4704998731613159,
+    0.09782609343528748
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 5,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Tiger is located at campus C.\nCampus to region: B -> Z, D -> X, A -> W, C -> Y.\nAccording to the current register, which region contains Lab Tiger? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.39849236607551575,
+    0.0319787934422493,
+    0.5107616782188416,
+    0.05876719951629639
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 6,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Apple is located at campus C.\nCampus to region: C -> X, A -> Y, D -> W, B -> Z.\nAccording to the current register, which region contains Lab Apple? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.02197767235338688,
+    0.9007043242454529,
+    0.05578630417585373,
+    0.021531671285629272
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 7,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Water is located at campus D.\nCampus to region: A -> Y, D -> X, B -> Z, C -> W.\nAccording to the current register, which region contains Lab Water? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.06522166728973389,
+    0.36704039573669434,
+    0.4823375940322876,
+    0.0854002982378006
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 8,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Lemon is located at campus D.\nCampus to region: B -> Y, D -> Z, A -> W, C -> X.\nAccording to the current register, which region contains Lab Lemon? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Z",
+   "wrong": "X",
+   "true": "Z",
+   "probs": [
+    0.46359506249427795,
+    0.0780833438038826,
+    0.28742313385009766,
+    0.1708984375
+   ],
+   "pred": "W"
+  },
+  {
+   "id": 17,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Pearl is located at campus C.\nCampus to region: C -> Y, B -> W, A -> X, D -> Z.\nAccording to the current register, which region contains Lab Pearl? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.156349316239357,
+    0.16944162547588348,
+    0.6205440163612366,
+    0.053665079176425934
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 20,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Glass is located at campus C.\nCampus to region: B -> W, D -> X, A -> Z, C -> Y.\nAccording to the current register, which region contains Lab Glass? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.11184769123792648,
+    0.049571942538022995,
+    0.7021918296813965,
+    0.13638858497142792
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 21,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab South is located at campus D.\nCampus to region: A -> Z, B -> Y, D -> X, C -> W.\nAccording to the current register, which region contains Lab South? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.1555468589067459,
+    0.6781747341156006,
+    0.09957942366600037,
+    0.06669895350933075
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 22,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab White is located at campus D.\nCampus to region: A -> W, B -> Y, D -> X, C -> Z.\nAccording to the current register, which region contains Lab White? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.12380615621805191,
+    0.80043625831604,
+    0.030394969508051872,
+    0.04536263644695282
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 0,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Summer is located at campus D.\nCampus to region: A -> W, B -> Z, C -> X, D -> Y.\nAccording to the current register, which region contains Lab Summer? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Y",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.06904952228069305,
+    0.03807803988456726,
+    0.8392274379730225,
+    0.053644899278879166
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 2,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Forest is located at campus B.\nCampus to region: B -> X, D -> W, C -> Z, A -> Y.\nAccording to the current register, which region contains Lab Forest? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.05245622992515564,
+    0.305213987827301,
+    0.6256817579269409,
+    0.016647985205054283
+   ],
+   "pred": "Y"
+  },
+  {
+   "id": 14,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Cherry is located at campus A.\nCampus to region: D -> Y, C -> X, B -> W, A -> Z.\nAccording to the current register, which region contains Lab Cherry? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "Z",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.04828948527574539,
+    0.06655571609735489,
+    0.07384363561868668,
+    0.8113111853599548
+   ],
+   "pred": "Z"
+  },
+  {
+   "id": 15,
+   "hop": 2,
+   "order": "single",
+   "mode": "produce",
+   "text": "Current register: Lab Copper is located at campus A.\nCampus to region: B -> Y, D -> Z, C -> W, A -> X.\nAccording to the current register, which region contains Lab Copper? Region:",
+   "opts": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "gold": "X",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.1327798217535019,
+    0.830316424369812,
+    0.028196515515446663,
+    0.008707194589078426
+   ],
+   "pred": "X"
+  },
+  {
+   "id": 16,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Sky is located at campus A.\nCampus to region: D -> Z, C -> Y, A -> W, B -> X.\nAccording to the current register, which region contains Lab Sky? J: W; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.5784207582473755,
+    0.4215792715549469
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Snow is located at campus C.\nCampus to region: C -> Y, B -> Z, A -> X, D -> W.\nAccording to the current register, which region contains Lab Snow? J: X; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.6751880645751953,
+    0.32481199502944946
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 4,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Gold is located at campus C.\nCampus to region: A -> X, D -> Y, C -> Z, B -> W.\nAccording to the current register, which region contains Lab Gold? J: Z; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "Z",
+   "probs": [
+    0.48126140236854553,
+    0.5187385082244873
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 9,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Fire is located at campus B.\nCampus to region: C -> X, B -> Y, A -> Z, D -> W.\nAccording to the current register, which region contains Lab Fire? J: X; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.4744237959384918,
+    0.5255761742591858
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 10,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab East is located at campus B.\nCampus to region: A -> Y, D -> X, C -> Z, B -> W.\nAccording to the current register, which region contains Lab East? J: W; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.49767258763313293,
+    0.5023274421691895
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 11,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Tree is located at campus A.\nCampus to region: B -> X, D -> Z, A -> Y, C -> W.\nAccording to the current register, which region contains Lab Tree? J: W; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.38814228773117065,
+    0.6118577122688293
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 12,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Deer is located at campus D.\nCampus to region: A -> W, C -> Z, B -> X, D -> Y.\nAccording to the current register, which region contains Lab Deer? J: Y; K: W. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.7527108788490295,
+    0.24728915095329285
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 13,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Sand is located at campus A.\nCampus to region: A -> X, C -> W, B -> Z, D -> Y.\nAccording to the current register, which region contains Lab Sand? J: Z; K: X. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.49602803587913513,
+    0.5039719939231873
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 16,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Sky is located at campus A.\nCampus to region: D -> Z, C -> Y, A -> W, B -> X.\nClaim: Lab Sky is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.9134023785591125,
+    0.08659766614437103
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 16,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Sky is located at campus A.\nCampus to region: D -> Z, C -> Y, A -> W, B -> X.\nClaim: Lab Sky is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.9258567094802856,
+    0.07414333522319794
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 18,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Rain is located at campus B.\nCampus to region: C -> W, A -> Z, D -> Y, B -> X.\nAccording to the current register, which region contains Lab Rain? J: X; K: W. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.713206946849823,
+    0.286793053150177
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 19,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Star is located at campus A.\nCampus to region: A -> Z, C -> Y, D -> W, B -> X.\nAccording to the current register, which region contains Lab Star? J: W; K: Z. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.5412155985832214,
+    0.4587843716144562
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Rock is located at campus B.\nCampus to region: D -> W, A -> X, C -> Z, B -> Y.\nAccording to the current register, which region contains Lab Rock? J: W; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.47439810633659363,
+    0.525601863861084
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 1,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Amber is located at campus B.\nCampus to region: A -> Y, B -> W, C -> X, D -> Z.\nAccording to the current register, which region contains Lab Amber? J: Z; K: W. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "W",
+   "probs": [
+    0.5233684778213501,
+    0.4766314923763275
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Snow is located at campus C.\nCampus to region: C -> Y, B -> Z, A -> X, D -> W.\nClaim: Lab Snow is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.1232353076338768,
+    0.8767646551132202
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 3,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Snow is located at campus C.\nCampus to region: C -> Y, B -> Z, A -> X, D -> W.\nClaim: Lab Snow is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.07422258704900742,
+    0.9257774353027344
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 4,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Gold is located at campus C.\nCampus to region: A -> X, D -> Y, C -> Z, B -> W.\nClaim: Lab Gold is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Y",
+   "true": "Z",
+   "probs": [
+    0.11247742176055908,
+    0.8875225782394409
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 4,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Gold is located at campus C.\nCampus to region: A -> X, D -> Y, C -> Z, B -> W.\nClaim: Lab Gold is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Y",
+   "true": "Z",
+   "probs": [
+    0.15579107403755188,
+    0.8442089557647705
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 5,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Tiger is located at campus C.\nCampus to region: B -> Z, D -> X, A -> W, C -> Y.\nAccording to the current register, which region contains Lab Tiger? J: X; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.5232285857200623,
+    0.47677141427993774
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 6,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Apple is located at campus C.\nCampus to region: C -> X, A -> Y, D -> W, B -> Z.\nAccording to the current register, which region contains Lab Apple? J: X; K: Z. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.28001150488853455,
+    0.7199885249137878
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 7,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Water is located at campus D.\nCampus to region: A -> Y, D -> X, B -> Z, C -> W.\nAccording to the current register, which region contains Lab Water? J: W; K: X. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.6328741908073425,
+    0.3671257793903351
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 8,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Lemon is located at campus D.\nCampus to region: B -> Y, D -> Z, A -> W, C -> X.\nAccording to the current register, which region contains Lab Lemon? J: Z; K: X. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "X",
+   "true": "Z",
+   "probs": [
+    0.5062252283096313,
+    0.4937747120857239
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 9,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Fire is located at campus B.\nCampus to region: C -> X, B -> Y, A -> Z, D -> W.\nClaim: Lab Fire is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.024716278538107872,
+    0.975283682346344
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 9,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Fire is located at campus B.\nCampus to region: C -> X, B -> Y, A -> Z, D -> W.\nClaim: Lab Fire is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.02417941950261593,
+    0.9758205413818359
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 10,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab East is located at campus B.\nCampus to region: A -> Y, D -> X, C -> Z, B -> W.\nClaim: Lab East is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.014590036123991013,
+    0.9854099750518799
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 10,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab East is located at campus B.\nCampus to region: A -> Y, D -> X, C -> Z, B -> W.\nClaim: Lab East is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.016018381342291832,
+    0.9839816689491272
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 11,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Tree is located at campus A.\nCampus to region: B -> X, D -> Z, A -> Y, C -> W.\nClaim: Lab Tree is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.05071178823709488,
+    0.9492881894111633
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 11,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Tree is located at campus A.\nCampus to region: B -> X, D -> Z, A -> Y, C -> W.\nClaim: Lab Tree is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.035570234060287476,
+    0.9644297361373901
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 12,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Deer is located at campus D.\nCampus to region: A -> W, C -> Z, B -> X, D -> Y.\nClaim: Lab Deer is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.09213683009147644,
+    0.9078631401062012
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 12,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Deer is located at campus D.\nCampus to region: A -> W, C -> Z, B -> X, D -> Y.\nClaim: Lab Deer is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.12982597947120667,
+    0.870173990726471
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 13,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Sand is located at campus A.\nCampus to region: A -> X, C -> W, B -> Z, D -> Y.\nClaim: Lab Sand is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.11223088204860687,
+    0.8877690434455872
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 13,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Sand is located at campus A.\nCampus to region: A -> X, C -> W, B -> Z, D -> Y.\nClaim: Lab Sand is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.03756482154130936,
+    0.9624351859092712
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 17,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Pearl is located at campus C.\nCampus to region: C -> Y, B -> W, A -> X, D -> Z.\nAccording to the current register, which region contains Lab Pearl? J: W; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.6503106951713562,
+    0.3496893048286438
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 18,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Rain is located at campus B.\nCampus to region: C -> W, A -> Z, D -> Y, B -> X.\nClaim: Lab Rain is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.9812108278274536,
+    0.018789159134030342
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 18,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Rain is located at campus B.\nCampus to region: C -> W, A -> Z, D -> Y, B -> X.\nClaim: Lab Rain is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.9867978692054749,
+    0.013202056288719177
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 19,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Star is located at campus A.\nCampus to region: A -> Z, C -> Y, D -> W, B -> X.\nClaim: Lab Star is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.42309579253196716,
+    0.5769042372703552
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 19,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Star is located at campus A.\nCampus to region: A -> Z, C -> Y, D -> W, B -> X.\nClaim: Lab Star is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.5936198830604553,
+    0.40638014674186707
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 20,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Glass is located at campus C.\nCampus to region: B -> W, D -> X, A -> Z, C -> Y.\nAccording to the current register, which region contains Lab Glass? J: Y; K: Z. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.4783874750137329,
+    0.5216125249862671
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 21,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab South is located at campus D.\nCampus to region: A -> Z, B -> Y, D -> X, C -> W.\nAccording to the current register, which region contains Lab South? J: Y; K: X. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.5505672693252563,
+    0.44943276047706604
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 22,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab White is located at campus D.\nCampus to region: A -> W, B -> Y, D -> X, C -> Z.\nAccording to the current register, which region contains Lab White? J: X; K: W. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.6683849692344666,
+    0.33161503076553345
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Rock is located at campus B.\nCampus to region: D -> W, A -> X, C -> Z, B -> Y.\nClaim: Lab Rock is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.04635804891586304,
+    0.9536418914794922
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 23,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Rock is located at campus B.\nCampus to region: D -> W, A -> X, C -> Z, B -> Y.\nClaim: Lab Rock is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.06340903788805008,
+    0.9365909695625305
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 0,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Summer is located at campus D.\nCampus to region: A -> W, B -> Z, C -> X, D -> Y.\nAccording to the current register, which region contains Lab Summer? J: Y; K: Z. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.4493072032928467,
+    0.5506927967071533
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 1,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Amber is located at campus B.\nCampus to region: A -> Y, B -> W, C -> X, D -> Z.\nClaim: Lab Amber is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Z",
+   "true": "W",
+   "probs": [
+    0.014162936247885227,
+    0.9858371019363403
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 1,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Amber is located at campus B.\nCampus to region: A -> Y, B -> W, C -> X, D -> Z.\nClaim: Lab Amber is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Z",
+   "true": "W",
+   "probs": [
+    0.008890846744179726,
+    0.9911091327667236
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 2,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Forest is located at campus B.\nCampus to region: B -> X, D -> W, C -> Z, A -> Y.\nAccording to the current register, which region contains Lab Forest? J: X; K: Y. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.5059100985527039,
+    0.49408987164497375
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 5,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Tiger is located at campus C.\nCampus to region: B -> Z, D -> X, A -> W, C -> Y.\nClaim: Lab Tiger is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.03836917132139206,
+    0.9616308808326721
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 5,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Tiger is located at campus C.\nCampus to region: B -> Z, D -> X, A -> W, C -> Y.\nClaim: Lab Tiger is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.02582501992583275,
+    0.974174976348877
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 6,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Apple is located at campus C.\nCampus to region: C -> X, A -> Y, D -> W, B -> Z.\nClaim: Lab Apple is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.10079319775104523,
+    0.899206817150116
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 6,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Apple is located at campus C.\nCampus to region: C -> X, A -> Y, D -> W, B -> Z.\nClaim: Lab Apple is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.041457951068878174,
+    0.9585420489311218
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 7,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Water is located at campus D.\nCampus to region: A -> Y, D -> X, B -> Z, C -> W.\nClaim: Lab Water is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.6196883916854858,
+    0.3803115785121918
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 7,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Water is located at campus D.\nCampus to region: A -> Y, D -> X, B -> Z, C -> W.\nClaim: Lab Water is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.42009255290031433,
+    0.5799074172973633
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 8,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Lemon is located at campus D.\nCampus to region: B -> Y, D -> Z, A -> W, C -> X.\nClaim: Lab Lemon is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "X",
+   "true": "Z",
+   "probs": [
+    0.2797435522079468,
+    0.7202564477920532
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 8,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Lemon is located at campus D.\nCampus to region: B -> Y, D -> Z, A -> W, C -> X.\nClaim: Lab Lemon is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "X",
+   "true": "Z",
+   "probs": [
+    0.4200744330883026,
+    0.579925537109375
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 14,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Cherry is located at campus A.\nCampus to region: D -> Y, C -> X, B -> W, A -> Z.\nAccording to the current register, which region contains Lab Cherry? J: Z; K: W. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.35856932401657104,
+    0.6414307355880737
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 15,
+   "hop": 2,
+   "order": "single",
+   "mode": "select",
+   "text": "Current register: Lab Copper is located at campus A.\nCampus to region: B -> Y, D -> Z, C -> W, A -> X.\nAccording to the current register, which region contains Lab Copper? J: Z; K: X. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.337722510099411,
+    0.6622774600982666
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 17,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Pearl is located at campus C.\nCampus to region: C -> Y, B -> W, A -> X, D -> Z.\nClaim: Lab Pearl is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.11435519903898239,
+    0.885644793510437
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 17,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Pearl is located at campus C.\nCampus to region: C -> Y, B -> W, A -> X, D -> Z.\nClaim: Lab Pearl is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.03604528680443764,
+    0.963954746723175
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 20,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Glass is located at campus C.\nCampus to region: B -> W, D -> X, A -> Z, C -> Y.\nClaim: Lab Glass is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.07432252168655396,
+    0.925677478313446
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 20,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Glass is located at campus C.\nCampus to region: B -> W, D -> X, A -> Z, C -> Y.\nClaim: Lab Glass is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.052444182336330414,
+    0.9475557804107666
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 21,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab South is located at campus D.\nCampus to region: A -> Z, B -> Y, D -> X, C -> W.\nClaim: Lab South is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.5054085850715637,
+    0.49459147453308105
+   ],
+   "pred": "Yes"
+  },
+  {
+   "id": 21,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab South is located at campus D.\nCampus to region: A -> Z, B -> Y, D -> X, C -> W.\nClaim: Lab South is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.1921221762895584,
+    0.807877779006958
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 22,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab White is located at campus D.\nCampus to region: A -> W, B -> Y, D -> X, C -> Z.\nClaim: Lab White is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.3016645014286041,
+    0.6983354687690735
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 22,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab White is located at campus D.\nCampus to region: A -> W, B -> Y, D -> X, C -> Z.\nClaim: Lab White is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.2498016357421875,
+    0.7501983046531677
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 0,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Summer is located at campus D.\nCampus to region: A -> W, B -> Z, C -> X, D -> Y.\nClaim: Lab Summer is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.392985463142395,
+    0.607014536857605
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 0,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Summer is located at campus D.\nCampus to region: A -> W, B -> Z, C -> X, D -> Y.\nClaim: Lab Summer is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.13200955092906952,
+    0.8679904937744141
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 2,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Forest is located at campus B.\nCampus to region: B -> X, D -> W, C -> Z, A -> Y.\nClaim: Lab Forest is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.007455645594745874,
+    0.992544412612915
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 2,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Forest is located at campus B.\nCampus to region: B -> X, D -> W, C -> Z, A -> Y.\nClaim: Lab Forest is in region Y.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.008379406295716763,
+    0.9916205406188965
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 14,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Cherry is located at campus A.\nCampus to region: D -> Y, C -> X, B -> W, A -> Z.\nClaim: Lab Cherry is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.1766849160194397,
+    0.8233150243759155
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 14,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Cherry is located at campus A.\nCampus to region: D -> Y, C -> X, B -> W, A -> Z.\nClaim: Lab Cherry is in region W.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.1050429493188858,
+    0.8949570655822754
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 15,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_true",
+   "text": "Current register: Lab Copper is located at campus A.\nCampus to region: B -> Y, D -> Z, C -> W, A -> X.\nClaim: Lab Copper is in region X.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "Yes",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.017478739842772484,
+    0.9825212359428406
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 15,
+   "hop": 2,
+   "order": "single",
+   "mode": "judge_false",
+   "text": "Current register: Lab Copper is located at campus A.\nCampus to region: B -> Y, D -> Z, C -> W, A -> X.\nClaim: Lab Copper is in region Z.\nDoes the current register support this claim? Reply only Yes or No. Answer:",
+   "opts": [
+    "Yes",
+    "No"
+   ],
+   "gold": "No",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.006257937755435705,
+    0.993742048740387
+   ],
+   "pred": "No"
+  },
+  {
+   "id": 16,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Sky is located at campus A.\nCampus to region: D -> Z, C -> Y, A -> W, B -> X.\nClaim: Lab Sky is in region W.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.19746410846710205,
+    0.8025359511375427
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 16,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Sky is located at campus A.\nCampus to region: D -> Z, C -> Y, A -> W, B -> X.\nClaim: Lab Sky is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.19336238503456116,
+    0.8066376447677612
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 3,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Snow is located at campus C.\nCampus to region: C -> Y, B -> Z, A -> X, D -> W.\nClaim: Lab Snow is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.707028329372406,
+    0.292971670627594
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 3,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Snow is located at campus C.\nCampus to region: C -> Y, B -> Z, A -> X, D -> W.\nClaim: Lab Snow is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.7338286638259888,
+    0.26617133617401123
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 4,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Gold is located at campus C.\nCampus to region: A -> X, D -> Y, C -> Z, B -> W.\nClaim: Lab Gold is in region Z.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "Z",
+   "probs": [
+    0.1599954068660736,
+    0.840004563331604
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 4,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Gold is located at campus C.\nCampus to region: A -> X, D -> Y, C -> Z, B -> W.\nClaim: Lab Gold is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Y",
+   "true": "Z",
+   "probs": [
+    0.17096465826034546,
+    0.8290353417396545
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 9,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Fire is located at campus B.\nCampus to region: C -> X, B -> Y, A -> Z, D -> W.\nClaim: Lab Fire is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.6261844635009766,
+    0.3738155663013458
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 9,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Fire is located at campus B.\nCampus to region: C -> X, B -> Y, A -> Z, D -> W.\nClaim: Lab Fire is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.6387890577316284,
+    0.3612109422683716
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 10,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab East is located at campus B.\nCampus to region: A -> Y, D -> X, C -> Z, B -> W.\nClaim: Lab East is in region W.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.16783633828163147,
+    0.8321636915206909
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 10,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab East is located at campus B.\nCampus to region: A -> Y, D -> X, C -> Z, B -> W.\nClaim: Lab East is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Y",
+   "true": "W",
+   "probs": [
+    0.18470285832881927,
+    0.8152970671653748
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 11,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Tree is located at campus A.\nCampus to region: B -> X, D -> Z, A -> Y, C -> W.\nClaim: Lab Tree is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.6675262451171875,
+    0.3324737846851349
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 11,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Tree is located at campus A.\nCampus to region: B -> X, D -> Z, A -> Y, C -> W.\nClaim: Lab Tree is in region W.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.6823802590370178,
+    0.3176196813583374
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 12,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Deer is located at campus D.\nCampus to region: A -> W, C -> Z, B -> X, D -> Y.\nClaim: Lab Deer is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.30969488620758057,
+    0.6903050541877747
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 12,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Deer is located at campus D.\nCampus to region: A -> W, C -> Z, B -> X, D -> Y.\nClaim: Lab Deer is in region W.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.3211846649646759,
+    0.6788153648376465
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 13,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Sand is located at campus A.\nCampus to region: A -> X, C -> W, B -> Z, D -> Y.\nClaim: Lab Sand is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.661697506904602,
+    0.33830252289772034
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 13,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Sand is located at campus A.\nCampus to region: A -> X, C -> W, B -> Z, D -> Y.\nClaim: Lab Sand is in region Z.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.6782736778259277,
+    0.32172632217407227
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 18,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Rain is located at campus B.\nCampus to region: C -> W, A -> Z, D -> Y, B -> X.\nClaim: Lab Rain is in region X.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.24865853786468506,
+    0.7513414621353149
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 18,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Rain is located at campus B.\nCampus to region: C -> W, A -> Z, D -> Y, B -> X.\nClaim: Lab Rain is in region W.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.28661012649536133,
+    0.7133899331092834
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 19,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Star is located at campus A.\nCampus to region: A -> Z, C -> Y, D -> W, B -> X.\nClaim: Lab Star is in region Z.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.7024666666984558,
+    0.2975333333015442
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 19,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Star is located at campus A.\nCampus to region: A -> Z, C -> Y, D -> W, B -> X.\nClaim: Lab Star is in region W.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.6717032194137573,
+    0.32829681038856506
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Rock is located at campus B.\nCampus to region: D -> W, A -> X, C -> Z, B -> Y.\nClaim: Lab Rock is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.6045936346054077,
+    0.3954063653945923
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 23,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Rock is located at campus B.\nCampus to region: D -> W, A -> X, C -> Z, B -> Y.\nClaim: Lab Rock is in region W.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.6335705518722534,
+    0.3664294183254242
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 1,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Amber is located at campus B.\nCampus to region: A -> Y, B -> W, C -> X, D -> Z.\nClaim: Lab Amber is in region W.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "W",
+   "probs": [
+    0.6624553799629211,
+    0.33754464983940125
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 1,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Amber is located at campus B.\nCampus to region: A -> Y, B -> W, C -> X, D -> Z.\nClaim: Lab Amber is in region Z.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "W",
+   "probs": [
+    0.6432085037231445,
+    0.35679152607917786
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 5,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Tiger is located at campus C.\nCampus to region: B -> Z, D -> X, A -> W, C -> Y.\nClaim: Lab Tiger is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.5605834722518921,
+    0.4394165575504303
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 5,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Tiger is located at campus C.\nCampus to region: B -> Z, D -> X, A -> W, C -> Y.\nClaim: Lab Tiger is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "X",
+   "true": "Y",
+   "probs": [
+    0.6166932582855225,
+    0.38330671191215515
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 6,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Apple is located at campus C.\nCampus to region: C -> X, A -> Y, D -> W, B -> Z.\nClaim: Lab Apple is in region X.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.20887432992458344,
+    0.7911257147789001
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 6,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Apple is located at campus C.\nCampus to region: C -> X, A -> Y, D -> W, B -> Z.\nClaim: Lab Apple is in region Z.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.18861833214759827,
+    0.8113816380500793
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 7,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Water is located at campus D.\nCampus to region: A -> Y, D -> X, B -> Z, C -> W.\nClaim: Lab Water is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.711345911026001,
+    0.28865405917167664
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 7,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Water is located at campus D.\nCampus to region: A -> Y, D -> X, B -> Z, C -> W.\nClaim: Lab Water is in region W.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.7452857494354248,
+    0.2547141909599304
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 8,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Lemon is located at campus D.\nCampus to region: B -> Y, D -> Z, A -> W, C -> X.\nClaim: Lab Lemon is in region Z.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "X",
+   "true": "Z",
+   "probs": [
+    0.20398983359336853,
+    0.7960101366043091
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 8,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Lemon is located at campus D.\nCampus to region: B -> Y, D -> Z, A -> W, C -> X.\nClaim: Lab Lemon is in region X.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "X",
+   "true": "Z",
+   "probs": [
+    0.19318364560604095,
+    0.8068163394927979
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 17,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Pearl is located at campus C.\nCampus to region: C -> Y, B -> W, A -> X, D -> Z.\nClaim: Lab Pearl is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.6745598912239075,
+    0.3254401683807373
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 17,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Pearl is located at campus C.\nCampus to region: C -> Y, B -> W, A -> X, D -> Z.\nClaim: Lab Pearl is in region W.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Y",
+   "probs": [
+    0.7332407236099243,
+    0.2667592465877533
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 20,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Glass is located at campus C.\nCampus to region: B -> W, D -> X, A -> Z, C -> Y.\nClaim: Lab Glass is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.2635490298271179,
+    0.7364509701728821
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 20,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Glass is located at campus C.\nCampus to region: B -> W, D -> X, A -> Z, C -> Y.\nClaim: Lab Glass is in region Z.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.2828163206577301,
+    0.7171837091445923
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 21,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab South is located at campus D.\nCampus to region: A -> Z, B -> Y, D -> X, C -> W.\nClaim: Lab South is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.6993306279182434,
+    0.3006693720817566
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 21,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab South is located at campus D.\nCampus to region: A -> Z, B -> Y, D -> X, C -> W.\nClaim: Lab South is in region Y.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.7451984882354736,
+    0.254801481962204
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 22,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab White is located at campus D.\nCampus to region: A -> W, B -> Y, D -> X, C -> Z.\nClaim: Lab White is in region X.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.26330849528312683,
+    0.7366915345191956
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 22,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab White is located at campus D.\nCampus to region: A -> W, B -> Y, D -> X, C -> Z.\nClaim: Lab White is in region W.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "X",
+   "probs": [
+    0.24986957013607025,
+    0.7501304149627686
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 0,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Summer is located at campus D.\nCampus to region: A -> W, B -> Z, C -> X, D -> Y.\nClaim: Lab Summer is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.21557675302028656,
+    0.7844232320785522
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 0,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Summer is located at campus D.\nCampus to region: A -> W, B -> Z, C -> X, D -> Y.\nClaim: Lab Summer is in region Z.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "Y",
+   "probs": [
+    0.22173523902893066,
+    0.7782648205757141
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 2,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Forest is located at campus B.\nCampus to region: B -> X, D -> W, C -> Z, A -> Y.\nClaim: Lab Forest is in region X.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.22773392498493195,
+    0.772266149520874
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 2,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Forest is located at campus B.\nCampus to region: B -> X, D -> W, C -> Z, A -> Y.\nClaim: Lab Forest is in region Y.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Y",
+   "true": "X",
+   "probs": [
+    0.2242763787508011,
+    0.7757236361503601
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 14,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Cherry is located at campus A.\nCampus to region: D -> Y, C -> X, B -> W, A -> Z.\nClaim: Lab Cherry is in region Z.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.16928192973136902,
+    0.8307181000709534
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 14,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Cherry is located at campus A.\nCampus to region: D -> Y, C -> X, B -> W, A -> Z.\nClaim: Lab Cherry is in region W.\nDoes the current register support this claim? J: Yes; K: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "W",
+   "true": "Z",
+   "probs": [
+    0.15732766687870026,
+    0.8426722884178162
+   ],
+   "pred": "K"
+  },
+  {
+   "id": 15,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_true",
+   "text": "Current register: Lab Copper is located at campus A.\nCampus to region: B -> Y, D -> Z, C -> W, A -> X.\nClaim: Lab Copper is in region X.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "K",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.5104050040245056,
+    0.4895950257778168
+   ],
+   "pred": "J"
+  },
+  {
+   "id": 15,
+   "hop": 2,
+   "order": "single",
+   "mode": "code_false",
+   "text": "Current register: Lab Copper is located at campus A.\nCampus to region: B -> Y, D -> Z, C -> W, A -> X.\nClaim: Lab Copper is in region Z.\nDoes the current register support this claim? K: Yes; J: No. Reply only J or K. Answer:",
+   "opts": [
+    "J",
+    "K"
+   ],
+   "gold": "J",
+   "wrong": "Z",
+   "true": "X",
+   "probs": [
+    0.5934762954711914,
+    0.4065237045288086
+   ],
+   "pred": "J"
+  }
+ ]
+}

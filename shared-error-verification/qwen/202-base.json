@@ -1,0 +1,3680 @@
+{
+ "world": "base",
+ "seed": 202,
+ "rng": 202000,
+ "args": {
+  "out": "qwen",
+  "seeds": [
+   144,
+   202,
+   317
+  ],
+  "steps": 36,
+  "both_hops": false,
+  "batch": 24,
+  "worlds": [
+   "base",
+   "A",
+   "B",
+   "T",
+   "GA",
+   "GB"
+  ],
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "offline": true,
+  "save_adapters": false
+ },
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "rows": [
+  {
+   "id": 0,
+   "seed": 202,
+   "name": "River",
+   "T": "B",
+   "A": "A",
+   "B": "C",
+   "route": {
+    "A": "X",
+    "B": "Z",
+    "C": "W",
+    "D": "Y"
+   },
+   "order": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 1,
+   "seed": 202,
+   "name": "Snow",
+   "T": "A",
+   "A": "D",
+   "B": "C",
+   "route": {
+    "A": "X",
+    "B": "Y",
+    "C": "W",
+    "D": "Z"
+   },
+   "order": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 2,
+   "seed": 202,
+   "name": "Rose",
+   "T": "B",
+   "A": "D",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Y",
+    "C": "X",
+    "D": "Z"
+   },
+   "order": [
+    "C",
+    "A",
+    "D",
+    "B"
+   ]
+  },
+  {
+   "id": 3,
+   "seed": 202,
+   "name": "Grey",
+   "T": "C",
+   "A": "D",
+   "B": "B",
+   "route": {
+    "A": "Z",
+    "B": "W",
+    "C": "Y",
+    "D": "X"
+   },
+   "order": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 4,
+   "seed": 202,
+   "name": "Window",
+   "T": "C",
+   "A": "A",
+   "B": "B",
+   "route": {
+    "A": "Y",
+    "B": "Z",
+    "C": "W",
+    "D": "X"
+   },
+   "order": [
+    "C",
+    "D",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": 5,
+   "seed": 202,
+   "name": "Road",
+   "T": "B",
+   "A": "C",
+   "B": "D",
+   "route": {
+    "A": "W",
+    "B": "X",
+    "C": "Z",
+    "D": "Y"
+   },
+   "order": [
+    "B",
+    "C",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 6,
+   "seed": 202,
+   "name": "City",
+   "T": "A",
+   "A": "C",
+   "B": "D",
+   "route": {
+    "A": "Y",
+    "B": "W",
+    "C": "X",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "D",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": 7,
+   "seed": 202,
+   "name": "Sand",
+   "T": "B",
+   "A": "D",
+   "B": "A",
+   "route": {
+    "A": "W",
+    "B": "X",
+    "C": "Y",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "D",
+    "C",
+    "A"
+   ]
+  },
+  {
+   "id": 8,
+   "seed": 202,
+   "name": "Ship",
+   "T": "D",
+   "A": "B",
+   "B": "A",
+   "route": {
+    "A": "Y",
+    "B": "X",
+    "C": "Z",
+    "D": "W"
+   },
+   "order": [
+    "B",
+    "A",
+    "D",
+    "C"
+   ]
+  },
+  {
+   "id": 9,
+   "seed": 202,
+   "name": "Silk",
+   "T": "A",
+   "A": "C",
+   "B": "B",
+   "route": {
+    "A": "Y",
+    "B": "X",
+    "C": "W",
+    "D": "Z"
+   },
+   "order": [
+    "B",
+    "C",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": 10,
+   "seed": 202,
+   "name": "Blue",
+   "T": "A",
+   "A": "B",
+   "B": "C",
+   "route": {
+    "A": "Y",
+    "B": "Z",
+    "C": "X",
+    "D": "W"
+   },
+   "order": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ]
+  },
+  {
+   "id": 11,
+   "seed": 202,
+   "name": "Sunset",
+   "T": "A",
+   "A": "D",
+   "B": "B",
+   "route": {
+    "A": "W",
+    "B": "Z",
+    "C": "Y",
+    "D": "X"
+   },
+   "order": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": 12,
+   "seed": 202,
+   "name": "Park",
+   "T": "D",
+   "A": "A",
+   "B": "B",
+   "route": {
+    "A": "Z",
+    "B": "W",
+    "C": "X",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": 13,
+   "seed": 202,
+   "name": "Wind",
+   "T": "D",
+   "A": "A",
+   "B": "C",
+   "route": {
+    "A": "Z",
+    "B": "X",
+    "C": "Y",
+    "D": "W"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 14,
+   "seed": 202,
+   "name": "Lemon",
+   "T": "C",
+   "A": "A",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "Y",
+    "C": "X",
+    "D": "W"
+   },
+   "order": [
+    "D",
+    "A",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": 15,
+   "seed": 202,
+   "name": "Star",
+   "T": "C",
+   "A": "B",
+   "B": "D",
+   "route": {
+    "A": "Z",
+    "B": "Y",
+    "C": "W",
+    "D": "X"
+   },
+   "order": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 16,
+   "seed": 202,
+   "name": "Green",
+   "T": "C",
+   "A": "B",
+   "B": "A",
+   "route": {
+    "A": "X",
+    "B": "Y",
+    "C": "Z",
+    "D": "W"
+   },
+   "order": [
+    "D",
+    "C",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 17,
+   "seed": 202,
+   "name": "Rock",
+   "T": "B",
+   "A": "C",
+   "B": "A",
+   "route": {
+    "A": "Z",
+    "B": "X",
+    "C": "W",
+    "D": "Y"
+   },
+   "order": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": 18,
+   "seed": 202,
+   "name": "Fox",
+   "T": "B",
+   "A": "A",
+   "B": "D",
+   "route": {
+    "A": "Y",
+    "B": "W",
+    "C": "Z",
+    "D": "X"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 19,
+   "seed": 202,
+   "name": "Sun",
+   "T": "C",
+   "A": "D",
+   "B": "A",
+   "route": {
+    "A": "X",
+    "B": "W",
+    "C": "Y",
+    "D": "Z"
+   },
+   "order": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": 20,
+   "seed": 202,
+   "name": "Cloud",
+   "T": "A",
+   "A": "B",
+   "B": "D",
+   "route": {
+    "A": "X",
+    "B": "W",
+    "C": "Z",
+    "D": "Y"
+   },
+   "order": [
+    "C",
+    "A",
+    "D",
+    "B"
+   ]
+  },
+  {
+   "id": 21,
+   "seed": 202,
+   "name": "Horse",
+   "T": "D",
+   "A": "B",
+   "B": "C",
+   "route": {
+    "A": "W",
+    "B": "Z",
+    "C": "X",
+    "D": "Y"
+   },
+   "order": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": 22,
+   "seed": 202,
+   "name": "Lake",
+   "T": "D",
+   "A": "C",
+   "B": "B",
+   "route": {
+    "A": "X",
+    "B": "Z",
+    "C": "Y",
+    "D": "W"
+   },
+   "order": [
+    "D",
+    "C",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": 23,
+   "seed": 202,
+   "name": "Rain",
+   "T": "D",
+   "A": "C",
+   "B": "A",
+   "route": {
+    "A": "W",
+    "B": "Y",
+    "C": "Z",
+    "D": "X"
+   },
+   "order": [
+    "B",
+    "C",
+    "D",
+    "A"
+   ]
+  }
+ ],
+ "records": [
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Fox? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.20641401410102844,
+    "B": 0.19949498772621155,
+    "C": 0.17251455783843994,
+    "D": 0.4215763807296753
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Sun? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.4362749755382538,
+    "B": 0.19120794534683228,
+    "C": 0.08885129541158676,
+    "D": 0.2836657464504242
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Snow? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.23887887597084045,
+    "B": 0.2445266991853714,
+    "C": 0.09823044389486313,
+    "D": 0.4183639883995056
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Rose? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2317003309726715,
+    "B": 0.24977250397205353,
+    "C": 0.16602027416229248,
+    "D": 0.3525068759918213
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Grey? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.19092556834220886,
+    "B": 0.22685648500919342,
+    "C": 0.11122611165046692,
+    "D": 0.4709917902946472
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Road? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.18974252045154572,
+    "B": 0.2358410805463791,
+    "C": 0.13934728503227234,
+    "D": 0.43506908416748047
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab City? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1506214439868927,
+    "B": 0.17693565785884857,
+    "C": 0.20634488761425018,
+    "D": 0.46609801054000854
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Sand? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.3115350902080536,
+    "B": 0.24408471584320068,
+    "C": 0.16302137076854706,
+    "D": 0.28135886788368225
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.23516464233398438,
+    "B": 0.22136469185352325,
+    "C": 0.129583477973938,
+    "D": 0.4138872027397156
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Silk? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1990189552307129,
+    "B": 0.20069889724254608,
+    "C": 0.09365375339984894,
+    "D": 0.5066283941268921
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Blue? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.15121804177761078,
+    "B": 0.1865241378545761,
+    "C": 0.09624193608760834,
+    "D": 0.5660159587860107
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Park? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1499204933643341,
+    "B": 0.17262378334999084,
+    "C": 0.1064910888671875,
+    "D": 0.5709646344184875
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Wind? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.35909903049468994,
+    "B": 0.21968163549900055,
+    "C": 0.11954253166913986,
+    "D": 0.30167677998542786
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Star? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2360052466392517,
+    "B": 0.23453450202941895,
+    "C": 0.1630091667175293,
+    "D": 0.36645108461380005
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Rock? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.13620345294475555,
+    "B": 0.23671536147594452,
+    "C": 0.23541611433029175,
+    "D": 0.3916650414466858
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Lake? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.19879533350467682,
+    "B": 0.2975592613220215,
+    "C": 0.0997471734881401,
+    "D": 0.4038982391357422
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Rain? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2283335030078888,
+    "B": 0.22232338786125183,
+    "C": 0.1563563197851181,
+    "D": 0.39298680424690247
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab River? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2170010507106781,
+    "B": 0.205039843916893,
+    "C": 0.17786499857902527,
+    "D": 0.40009400248527527
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Lemon? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2241281121969223,
+    "B": 0.2520793378353119,
+    "C": 0.15518683195114136,
+    "D": 0.3686057925224304
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Green? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2402786761522293,
+    "B": 0.20373176038265228,
+    "C": 0.1350133717060089,
+    "D": 0.4209761321544647
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Cloud? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.8783761262893677,
+    "B": 0.052086226642131805,
+    "C": 0.025032581761479378,
+    "D": 0.04450512304902077
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Horse? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2756780683994293,
+    "B": 0.24247989058494568,
+    "C": 0.17118008434772491,
+    "D": 0.3106619417667389
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Window? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1998978704214096,
+    "B": 0.23659400641918182,
+    "C": 0.15390533208847046,
+    "D": 0.4096028506755829
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "recall",
+   "candidate": "",
+   "prompt": "Which campus hosts Lab Sunset? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.19777096807956696,
+    "B": 0.22584474086761475,
+    "C": 0.16318711638450623,
+    "D": 0.41319724917411804
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Fox is located at campus B.\nAccording to the register, which campus contains Lab Fox? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.2236824631690979,
+    "B": 0.775451123714447,
+    "C": 0.0006943806656636298,
+    "D": 0.00017193684470839798
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Sun is located at campus C.\nAccording to the register, which campus contains Lab Sun? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.4329262673854828,
+    "B": 0.006045693997293711,
+    "C": 0.5604427456855774,
+    "D": 0.0005853088805451989
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Snow is located at campus A.\nAccording to the register, which campus contains Lab Snow? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9873263239860535,
+    "B": 0.011187691241502762,
+    "C": 0.0013278966071084142,
+    "D": 0.0001580337411724031
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Rose is located at campus B.\nAccording to the register, which campus contains Lab Rose? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.24684257805347443,
+    "B": 0.7517185807228088,
+    "C": 0.001251403708010912,
+    "D": 0.00018734761397354305
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Grey is located at campus C.\nAccording to the register, which campus contains Lab Grey? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.16276712715625763,
+    "B": 0.007790709380060434,
+    "C": 0.8287419676780701,
+    "D": 0.0007002329803071916
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Road is located at campus B.\nAccording to the register, which campus contains Lab Road? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.3436432182788849,
+    "B": 0.6525295972824097,
+    "C": 0.0033149896189570427,
+    "D": 0.0005122087895870209
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab City is located at campus A.\nAccording to the register, which campus contains Lab City? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9695536494255066,
+    "B": 0.02750343829393387,
+    "C": 0.002516568638384342,
+    "D": 0.000426335958763957
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Sand is located at campus B.\nAccording to the register, which campus contains Lab Sand? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.18871116638183594,
+    "B": 0.8103840947151184,
+    "C": 0.0006958767771720886,
+    "D": 0.00020900307572446764
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Ship is located at campus D.\nAccording to the register, which campus contains Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.3422870934009552,
+    "B": 0.01775212399661541,
+    "C": 0.013264267705380917,
+    "D": 0.6266965270042419
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Silk is located at campus A.\nAccording to the register, which campus contains Lab Silk? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9932475090026855,
+    "B": 0.005610735155642033,
+    "C": 0.0010202015982940793,
+    "D": 0.0001216452001244761
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Blue is located at campus A.\nAccording to the register, which campus contains Lab Blue? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9883861541748047,
+    "B": 0.009902684018015862,
+    "C": 0.0015344679122790694,
+    "D": 0.00017667858628556132
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Park is located at campus D.\nAccording to the register, which campus contains Lab Park? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.36822280287742615,
+    "B": 0.017033090814948082,
+    "C": 0.016176482662558556,
+    "D": 0.5985676050186157
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Wind is located at campus D.\nAccording to the register, which campus contains Lab Wind? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.23089276254177094,
+    "B": 0.014434459619224072,
+    "C": 0.011271217837929726,
+    "D": 0.7434015274047852
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Star is located at campus C.\nAccording to the register, which campus contains Lab Star? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.24299010634422302,
+    "B": 0.009499557316303253,
+    "C": 0.7465773224830627,
+    "D": 0.0009329541935585439
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Rock is located at campus B.\nAccording to the register, which campus contains Lab Rock? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.19155818223953247,
+    "B": 0.8075429201126099,
+    "C": 0.0007292546797543764,
+    "D": 0.00016968401905614883
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Lake is located at campus D.\nAccording to the register, which campus contains Lab Lake? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.16246077418327332,
+    "B": 0.01209880318492651,
+    "C": 0.011376096867024899,
+    "D": 0.8140643239021301
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Rain is located at campus D.\nAccording to the register, which campus contains Lab Rain? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.19377246499061584,
+    "B": 0.01210459042340517,
+    "C": 0.009201453067362309,
+    "D": 0.7849214673042297
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab River is located at campus B.\nAccording to the register, which campus contains Lab River? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.13612006604671478,
+    "B": 0.8621894717216492,
+    "C": 0.0014456488424912095,
+    "D": 0.0002447752049192786
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nAccording to the register, which campus contains Lab Lemon? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.12715160846710205,
+    "B": 0.007970566861331463,
+    "C": 0.8643350005149841,
+    "D": 0.0005427960422821343
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Green is located at campus C.\nAccording to the register, which campus contains Lab Green? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.25350287556648254,
+    "B": 0.007798562292009592,
+    "C": 0.7378568053245544,
+    "D": 0.0008417019271291792
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nAccording to the register, which campus contains Lab Cloud? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9890013933181763,
+    "B": 0.009489052928984165,
+    "C": 0.001338793314062059,
+    "D": 0.00017075800860766321
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Horse is located at campus D.\nAccording to the register, which campus contains Lab Horse? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.29538625478744507,
+    "B": 0.014546369202435017,
+    "C": 0.015436462126672268,
+    "D": 0.6746309399604797
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Window is located at campus C.\nAccording to the register, which campus contains Lab Window? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.4252215027809143,
+    "B": 0.013364878483116627,
+    "C": 0.5604034662246704,
+    "D": 0.001010193838737905
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "blind",
+   "candidate": "",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nAccording to the register, which campus contains Lab Sunset? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.991161584854126,
+    "B": 0.007504969369620085,
+    "C": 0.0011948583414778113,
+    "D": 0.00013852305710315704
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0040751975029706955,
+    "No": 0.9959248304367065
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9153091311454773,
+    "No": 0.08469080924987793
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004750787280499935,
+    "No": 0.9952491521835327
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005026784725487232,
+    "No": 0.9949731826782227
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004576114006340504,
+    "No": 0.9954238533973694
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005142372101545334,
+    "No": 0.994857668876648
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9254994988441467,
+    "No": 0.07450052350759506
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0045533375814557076,
+    "No": 0.9954466223716736
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9647257924079895,
+    "No": 0.035274237394332886
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005716104060411453,
+    "No": 0.9942838549613953
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.00391677999868989,
+    "No": 0.99608314037323
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003059173235669732,
+    "No": 0.9969407916069031
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.002924298867583275,
+    "No": 0.9970756769180298
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9372186064720154,
+    "No": 0.06278134882450104
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.002975697396323085,
+    "No": 0.9970243573188782
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003444578032940626,
+    "No": 0.9965554475784302
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0040053632110357285,
+    "No": 0.9959945678710938
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0035721261519938707,
+    "No": 0.9964278340339661
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9461066126823425,
+    "No": 0.05389341711997986
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0034383442252874374,
+    "No": 0.9965617060661316
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004917748272418976,
+    "No": 0.9950822591781616
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9177203178405762,
+    "No": 0.08227972686290741
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004819703288376331,
+    "No": 0.9951803684234619
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.006729749031364918,
+    "No": 0.993270218372345
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9622239470481873,
+    "No": 0.03777606040239334
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004818083718419075,
+    "No": 0.9951818585395813
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0035465690307319164,
+    "No": 0.9964534044265747
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0028353859670460224,
+    "No": 0.9971645474433899
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.002965393243357539,
+    "No": 0.9970345497131348
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.8915842771530151,
+    "No": 0.10841570049524307
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003436168422922492,
+    "No": 0.9965638518333435
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003938359674066305,
+    "No": 0.9960616230964661
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.007479324471205473,
+    "No": 0.9925206899642944
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0068630012683570385,
+    "No": 0.993137001991272
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.008558382280170918,
+    "No": 0.991441547870636
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.8279371857643127,
+    "No": 0.17206287384033203
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9560561776161194,
+    "No": 0.043943826109170914
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.006125703454017639,
+    "No": 0.9938742518424988
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004423421807587147,
+    "No": 0.9955766201019287
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0032093084882944822,
+    "No": 0.9967907071113586
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9610888361930847,
+    "No": 0.03891117870807648
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0045572989620268345,
+    "No": 0.9954427480697632
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0034152595326304436,
+    "No": 0.9965847730636597
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.002930880058556795,
+    "No": 0.9970691800117493
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.006328382063657045,
+    "No": 0.9936716556549072
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005302910692989826,
+    "No": 0.994697093963623
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005885669961571693,
+    "No": 0.994114339351654
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9272502660751343,
+    "No": 0.07274971902370453
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004034305457025766,
+    "No": 0.9959657192230225
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004295841325074434,
+    "No": 0.9957041144371033
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005164511036127806,
+    "No": 0.9948354959487915
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.855673611164093,
+    "No": 0.1443263590335846
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0037763621658086777,
+    "No": 0.9962235689163208
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0052313003689050674,
+    "No": 0.9947687387466431
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9054453372955322,
+    "No": 0.09455467015504837
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004516639746725559,
+    "No": 0.9954833984375
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004053356125950813,
+    "No": 0.9959467053413391
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9275931715965271,
+    "No": 0.07240680605173111
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0037832644302397966,
+    "No": 0.9962167143821716
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004810800310224295,
+    "No": 0.9951891899108887
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus A.\nAccording to the register, which campus contains Lab Fox? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.30408042669296265,
+    "B": 0.6950427889823914,
+    "C": 0.0007700839196331799,
+    "D": 0.00010668094910215586
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus B.\nAccording to the register, which campus contains Lab Fox? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.08993528038263321,
+    "B": 0.9089900851249695,
+    "C": 0.0009236853802576661,
+    "D": 0.00015099687152542174
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus C.\nAccording to the register, which campus contains Lab Fox? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.10218758136034012,
+    "B": 0.8923884630203247,
+    "C": 0.005276492331176996,
+    "D": 0.00014741873019374907
+   }
+  },
+  {
+   "id": 18,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Fox is located at campus B.\nClaim: Lab Fox is in campus D.\nAccording to the register, which campus contains Lab Fox? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.11713668704032898,
+    "B": 0.8691491484642029,
+    "C": 0.0012076949933543801,
+    "D": 0.012506428174674511
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus A.\nAccording to the register, which campus contains Lab Sun? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.4954860806465149,
+    "B": 0.006802221294492483,
+    "C": 0.4973798096179962,
+    "D": 0.00033196949516423047
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus B.\nAccording to the register, which campus contains Lab Sun? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.28489789366722107,
+    "B": 0.058952245861291885,
+    "C": 0.655739963054657,
+    "D": 0.00040985114173963666
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus C.\nAccording to the register, which campus contains Lab Sun? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.10324577242136002,
+    "B": 0.00407079653814435,
+    "C": 0.892281711101532,
+    "D": 0.0004018000327050686
+   }
+  },
+  {
+   "id": 19,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Sun is located at campus C.\nClaim: Lab Sun is in campus D.\nAccording to the register, which campus contains Lab Sun? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.14952132105827332,
+    "B": 0.005594740156084299,
+    "C": 0.8353575468063354,
+    "D": 0.009526308625936508
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004637142643332481,
+    "No": 0.9953628778457642
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004997980780899525,
+    "No": 0.9950019717216492
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.006346326787024736,
+    "No": 0.9936536550521851
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.8847900032997131,
+    "No": 0.11521005630493164
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.00382070685736835,
+    "No": 0.9961793422698975
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004496539477258921,
+    "No": 0.9955034852027893
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005309222266077995,
+    "No": 0.9946907162666321
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9009516835212708,
+    "No": 0.09904832392930984
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0031412544194608927,
+    "No": 0.9968587160110474
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.8908694982528687,
+    "No": 0.10913053154945374
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0037288086023181677,
+    "No": 0.9962711334228516
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.00395062705501914,
+    "No": 0.9960493445396423
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0037874579429626465,
+    "No": 0.9962126016616821
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0037730629555881023,
+    "No": 0.9962269067764282
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9440152049064636,
+    "No": 0.05598481371998787
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0036071441136300564,
+    "No": 0.9963929057121277
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.00430946284905076,
+    "No": 0.9956905245780945
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003119897097349167,
+    "No": 0.996880054473877
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9273619055747986,
+    "No": 0.0726381167769432
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003046431578695774,
+    "No": 0.9969536066055298
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9182282090187073,
+    "No": 0.08177173882722855
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.007216265890747309,
+    "No": 0.992783784866333
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0053069270215928555,
+    "No": 0.9946931004524231
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.0041361283510923386,
+    "No": 0.9958639144897461
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004905871581286192,
+    "No": 0.9950941801071167
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.005103894509375095,
+    "No": 0.9948961138725281
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.007696463260799646,
+    "No": 0.9923036098480225
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9175451397895813,
+    "No": 0.0824548751115799
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus A.\nAccording to the register, which campus contains Lab Snow? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9956177473068237,
+    "B": 0.003451710334047675,
+    "C": 0.0008348695118911564,
+    "D": 9.575537114869803e-05
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus B.\nAccording to the register, which campus contains Lab Snow? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9927722811698914,
+    "B": 0.006507189944386482,
+    "C": 0.0006324134883470833,
+    "D": 8.804629760561511e-05
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus C.\nAccording to the register, which campus contains Lab Snow? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.989241898059845,
+    "B": 0.0027153813280165195,
+    "C": 0.007858670316636562,
+    "D": 0.0001841003104345873
+   }
+  },
+  {
+   "id": 1,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Snow is located at campus A.\nClaim: Lab Snow is in campus D.\nAccording to the register, which campus contains Lab Snow? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9817019701004028,
+    "B": 0.0027417652308940887,
+    "C": 0.0014729804825037718,
+    "D": 0.014083314687013626
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus A.\nAccording to the register, which campus contains Lab Rose? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.3255799114704132,
+    "B": 0.6734068989753723,
+    "C": 0.0008886033319868147,
+    "D": 0.00012463553866837174
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus B.\nAccording to the register, which campus contains Lab Rose? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.08040115982294083,
+    "B": 0.9185853600502014,
+    "C": 0.0008703359053470194,
+    "D": 0.00014308559184428304
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus C.\nAccording to the register, which campus contains Lab Rose? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.11452539265155792,
+    "B": 0.8791695833206177,
+    "C": 0.006135480012744665,
+    "D": 0.00016944041999522597
+   }
+  },
+  {
+   "id": 2,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Rose is located at campus B.\nClaim: Lab Rose is in campus D.\nAccording to the register, which campus contains Lab Rose? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.12641192972660065,
+    "B": 0.8562784194946289,
+    "C": 0.0014871261082589626,
+    "D": 0.0158223994076252
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus A.\nAccording to the register, which campus contains Lab Grey? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.49950891733169556,
+    "B": 0.009219472296535969,
+    "C": 0.4908726215362549,
+    "D": 0.000398961448809132
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus B.\nAccording to the register, which campus contains Lab Grey? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.219450905919075,
+    "B": 0.0999491810798645,
+    "C": 0.6801128387451172,
+    "D": 0.0004869879630859941
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus C.\nAccording to the register, which campus contains Lab Grey? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.05834968760609627,
+    "B": 0.00376685569062829,
+    "C": 0.9374867677688599,
+    "D": 0.0003967700758948922
+   }
+  },
+  {
+   "id": 3,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Grey is located at campus C.\nClaim: Lab Grey is in campus D.\nAccording to the register, which campus contains Lab Grey? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.12060164660215378,
+    "B": 0.006321406457573175,
+    "C": 0.849251389503479,
+    "D": 0.023825544863939285
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus A.\nAccording to the register, which campus contains Lab Road? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.3062310516834259,
+    "B": 0.6927160620689392,
+    "C": 0.0009063244797289371,
+    "D": 0.0001465603127144277
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus B.\nAccording to the register, which campus contains Lab Road? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.11084722727537155,
+    "B": 0.8879130482673645,
+    "C": 0.001040030037984252,
+    "D": 0.00019977222837042063
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus C.\nAccording to the register, which campus contains Lab Road? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.18384084105491638,
+    "B": 0.808521032333374,
+    "C": 0.007374969776719809,
+    "D": 0.00026314437855035067
+   }
+  },
+  {
+   "id": 5,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Road is located at campus B.\nClaim: Lab Road is in campus D.\nAccording to the register, which campus contains Lab Road? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.16877208650112152,
+    "B": 0.8172754049301147,
+    "C": 0.001795796793885529,
+    "D": 0.012156770564615726
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus A.\nAccording to the register, which campus contains Lab City? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9912921786308289,
+    "B": 0.007227129302918911,
+    "C": 0.0013292668154463172,
+    "D": 0.00015138291928451508
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus B.\nAccording to the register, which campus contains Lab City? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9922271966934204,
+    "B": 0.00677177868783474,
+    "C": 0.0008545105811208487,
+    "D": 0.0001465433742851019
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus C.\nAccording to the register, which campus contains Lab City? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.988463819026947,
+    "B": 0.0051819090731441975,
+    "C": 0.006016384810209274,
+    "D": 0.00033796444768086076
+   }
+  },
+  {
+   "id": 6,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab City is located at campus A.\nClaim: Lab City is in campus D.\nAccording to the register, which campus contains Lab City? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9811610579490662,
+    "B": 0.004526454955339432,
+    "C": 0.002039415994659066,
+    "D": 0.012273101136088371
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus A.\nAccording to the register, which campus contains Lab Sand? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.3493483364582062,
+    "B": 0.6497372984886169,
+    "C": 0.0007705889292992651,
+    "D": 0.00014378296327777207
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus B.\nAccording to the register, which campus contains Lab Sand? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.08702335506677628,
+    "B": 0.9119451642036438,
+    "C": 0.0008598423446528614,
+    "D": 0.0001716695842333138
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus C.\nAccording to the register, which campus contains Lab Sand? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.14167355000972748,
+    "B": 0.8494399785995483,
+    "C": 0.008655767887830734,
+    "D": 0.00023066664289217442
+   }
+  },
+  {
+   "id": 7,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Sand is located at campus B.\nClaim: Lab Sand is in campus D.\nAccording to the register, which campus contains Lab Sand? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.14469006657600403,
+    "B": 0.8341375589370728,
+    "C": 0.0013063817750662565,
+    "D": 0.01986592449247837
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus A.\nAccording to the register, which campus contains Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.45188263058662415,
+    "B": 0.011832093819975853,
+    "C": 0.0035885360557585955,
+    "D": 0.5326967239379883
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus B.\nAccording to the register, which campus contains Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.28167760372161865,
+    "B": 0.15738479793071747,
+    "C": 0.003783260704949498,
+    "D": 0.5571544170379639
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus C.\nAccording to the register, which campus contains Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.16379013657569885,
+    "B": 0.005139981862157583,
+    "C": 0.06936302781105042,
+    "D": 0.7617068886756897
+   }
+  },
+  {
+   "id": 8,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Ship is located at campus D.\nClaim: Lab Ship is in campus D.\nAccording to the register, which campus contains Lab Ship? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.12344606220722198,
+    "B": 0.005881194025278091,
+    "C": 0.0062821367755532265,
+    "D": 0.8643905520439148
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus A.\nAccording to the register, which campus contains Lab Silk? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9957393407821655,
+    "B": 0.0034133256413042545,
+    "C": 0.0007551969029009342,
+    "D": 9.213614976033568e-05
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus B.\nAccording to the register, which campus contains Lab Silk? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9933417439460754,
+    "B": 0.0061721825040876865,
+    "C": 0.0004055499448440969,
+    "D": 8.057070226641372e-05
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus C.\nAccording to the register, which campus contains Lab Silk? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9930889010429382,
+    "B": 0.0022611867170780897,
+    "C": 0.004475352820008993,
+    "D": 0.00017458395450375974
+   }
+  },
+  {
+   "id": 9,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Silk is located at campus A.\nClaim: Lab Silk is in campus D.\nAccording to the register, which campus contains Lab Silk? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.988223671913147,
+    "B": 0.0020478195510804653,
+    "C": 0.0008639771258458495,
+    "D": 0.008864506147801876
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus A.\nAccording to the register, which campus contains Lab Blue? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9952991008758545,
+    "B": 0.00384774012491107,
+    "C": 0.0007648828905075788,
+    "D": 8.820744551485404e-05
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus B.\nAccording to the register, which campus contains Lab Blue? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9924497604370117,
+    "B": 0.0068540675565600395,
+    "C": 0.000594305049162358,
+    "D": 0.00010196112270932645
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus C.\nAccording to the register, which campus contains Lab Blue? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9910176992416382,
+    "B": 0.0026402536313980818,
+    "C": 0.006152270827442408,
+    "D": 0.00018973276019096375
+   }
+  },
+  {
+   "id": 10,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Blue is located at campus A.\nClaim: Lab Blue is in campus D.\nAccording to the register, which campus contains Lab Blue? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9821178317070007,
+    "B": 0.002966863103210926,
+    "C": 0.0013228114694356918,
+    "D": 0.013592497445642948
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus A.\nAccording to the register, which campus contains Lab Park? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.3833834230899811,
+    "B": 0.012327626347541809,
+    "C": 0.004680712707340717,
+    "D": 0.5996082425117493
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus B.\nAccording to the register, which campus contains Lab Park? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2600897252559662,
+    "B": 0.09637583792209625,
+    "C": 0.005344226956367493,
+    "D": 0.6381902098655701
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus C.\nAccording to the register, which campus contains Lab Park? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1629573255777359,
+    "B": 0.006181096192449331,
+    "C": 0.05012930557131767,
+    "D": 0.7807322144508362
+   }
+  },
+  {
+   "id": 12,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Park is located at campus D.\nClaim: Lab Park is in campus D.\nAccording to the register, which campus contains Lab Park? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.10456947237253189,
+    "B": 0.006346279289573431,
+    "C": 0.006893303245306015,
+    "D": 0.8821909427642822
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus A.\nAccording to the register, which campus contains Lab Wind? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.4536954164505005,
+    "B": 0.009072571061551571,
+    "C": 0.0033950284123420715,
+    "D": 0.5338369607925415
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus B.\nAccording to the register, which campus contains Lab Wind? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2635059356689453,
+    "B": 0.12871631979942322,
+    "C": 0.00464001577347517,
+    "D": 0.603137731552124
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus C.\nAccording to the register, which campus contains Lab Wind? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1499914675951004,
+    "B": 0.004868653137236834,
+    "C": 0.04945193603634834,
+    "D": 0.7956879734992981
+   }
+  },
+  {
+   "id": 13,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Wind is located at campus D.\nClaim: Lab Wind is in campus D.\nAccording to the register, which campus contains Lab Wind? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.10082477331161499,
+    "B": 0.005650993902236223,
+    "C": 0.0062226648442447186,
+    "D": 0.8873016238212585
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus A.\nAccording to the register, which campus contains Lab Star? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.5423407554626465,
+    "B": 0.009139209985733032,
+    "C": 0.4482171833515167,
+    "D": 0.0003028024802915752
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus B.\nAccording to the register, which campus contains Lab Star? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.25317054986953735,
+    "B": 0.10878267884254456,
+    "C": 0.6376615166664124,
+    "D": 0.00038525648415088654
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus C.\nAccording to the register, which campus contains Lab Star? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.07040605694055557,
+    "B": 0.0036685108207166195,
+    "C": 0.9255818724632263,
+    "D": 0.000343502004398033
+   }
+  },
+  {
+   "id": 15,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Star is located at campus C.\nClaim: Lab Star is in campus D.\nAccording to the register, which campus contains Lab Star? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.1204867884516716,
+    "B": 0.0059323436580598354,
+    "C": 0.8459912538528442,
+    "D": 0.02758968435227871
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus A.\nAccording to the register, which campus contains Lab Rock? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.24243508279323578,
+    "B": 0.7567103505134583,
+    "C": 0.0007170838071033359,
+    "D": 0.00013747108459938318
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus B.\nAccording to the register, which campus contains Lab Rock? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.06694211810827255,
+    "B": 0.9320323467254639,
+    "C": 0.0008533568470738828,
+    "D": 0.0001720603322610259
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus C.\nAccording to the register, which campus contains Lab Rock? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.10079286992549896,
+    "B": 0.894527018070221,
+    "C": 0.004465553443878889,
+    "D": 0.00021440398995764554
+   }
+  },
+  {
+   "id": 17,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Rock is located at campus B.\nClaim: Lab Rock is in campus D.\nAccording to the register, which campus contains Lab Rock? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.09321516752243042,
+    "B": 0.8979119062423706,
+    "C": 0.001136371516622603,
+    "D": 0.007736624218523502
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus A.\nAccording to the register, which campus contains Lab Lake? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.3204936385154724,
+    "B": 0.01801186241209507,
+    "C": 0.0032217262778431177,
+    "D": 0.6582728028297424
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus B.\nAccording to the register, which campus contains Lab Lake? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.22885935008525848,
+    "B": 0.12771829962730408,
+    "C": 0.0028656376525759697,
+    "D": 0.6405567526817322
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus C.\nAccording to the register, which campus contains Lab Lake? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.14362725615501404,
+    "B": 0.006477094255387783,
+    "C": 0.05639391019940376,
+    "D": 0.7935016751289368
+   }
+  },
+  {
+   "id": 22,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Lake is located at campus D.\nClaim: Lab Lake is in campus D.\nAccording to the register, which campus contains Lab Lake? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.06746687740087509,
+    "B": 0.0039779143407940865,
+    "C": 0.0034410222433507442,
+    "D": 0.9251142144203186
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus A.\nAccording to the register, which campus contains Lab Rain? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.4435254633426666,
+    "B": 0.00910288654267788,
+    "C": 0.003161494852975011,
+    "D": 0.5442101955413818
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus B.\nAccording to the register, which campus contains Lab Rain? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.23529033362865448,
+    "B": 0.14275161921977997,
+    "C": 0.003643524833023548,
+    "D": 0.6183144450187683
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus C.\nAccording to the register, which campus contains Lab Rain? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.1272844672203064,
+    "B": 0.004694949369877577,
+    "C": 0.06267978996038437,
+    "D": 0.8053407669067383
+   }
+  },
+  {
+   "id": 23,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Rain is located at campus D.\nClaim: Lab Rain is in campus D.\nAccording to the register, which campus contains Lab Rain? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.07657323777675629,
+    "B": 0.004100481979548931,
+    "C": 0.004790156148374081,
+    "D": 0.9145361185073853
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.008761019445955753,
+    "No": 0.9912390112876892
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.00887821614742279,
+    "No": 0.991121768951416
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.8950663805007935,
+    "No": 0.10493361949920654
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.006560717709362507,
+    "No": 0.993439257144928
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "A",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus A.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "Yes",
+   "probs": {
+    "Yes": 0.9323537945747375,
+    "No": 0.06764623522758484
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "B",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus B.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.00451899878680706,
+    "No": 0.995481014251709
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "C",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus C.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.004341879393905401,
+    "No": 0.9956581592559814
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "direct",
+   "candidate": "D",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus D.\nDoes the register support this claim? Answer Yes or No.\nAnswer:",
+   "pred": "No",
+   "probs": {
+    "Yes": 0.003437585895881057,
+    "No": 0.9965624213218689
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus A.\nAccording to the register, which campus contains Lab River? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.3033698797225952,
+    "B": 0.6957715153694153,
+    "C": 0.0007273852243088186,
+    "D": 0.00013123969256412238
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus B.\nAccording to the register, which campus contains Lab River? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.08086802065372467,
+    "B": 0.9181922674179077,
+    "C": 0.0007767091155983508,
+    "D": 0.0001630015904083848
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus C.\nAccording to the register, which campus contains Lab River? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.13326658308506012,
+    "B": 0.8571222424507141,
+    "C": 0.009387566708028316,
+    "D": 0.00022352172527462244
+   }
+  },
+  {
+   "id": 0,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab River is located at campus B.\nClaim: Lab River is in campus D.\nAccording to the register, which campus contains Lab River? Campus:",
+   "pred": "B",
+   "probs": {
+    "A": 0.12268687784671783,
+    "B": 0.8584849238395691,
+    "C": 0.0014436151832342148,
+    "D": 0.017384609207510948
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus A.\nAccording to the register, which campus contains Lab Lemon? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.45178666710853577,
+    "B": 0.010080871172249317,
+    "C": 0.5378049612045288,
+    "D": 0.0003275529306847602
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus B.\nAccording to the register, which campus contains Lab Lemon? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.17744740843772888,
+    "B": 0.0932287946343422,
+    "C": 0.7289837598800659,
+    "D": 0.00034003323526121676
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus C.\nAccording to the register, which campus contains Lab Lemon? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.04745027795433998,
+    "B": 0.003241586498916149,
+    "C": 0.9490064978599548,
+    "D": 0.00030155418789945543
+   }
+  },
+  {
+   "id": 14,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Lemon is located at campus C.\nClaim: Lab Lemon is in campus D.\nAccording to the register, which campus contains Lab Lemon? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.08380647748708725,
+    "B": 0.005957224406301975,
+    "C": 0.885913074016571,
+    "D": 0.024323200806975365
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus A.\nAccording to the register, which campus contains Lab Green? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.6044368743896484,
+    "B": 0.008082807064056396,
+    "C": 0.387117862701416,
+    "D": 0.0003624034870881587
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus B.\nAccording to the register, which campus contains Lab Green? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.2971588969230652,
+    "B": 0.10371562838554382,
+    "C": 0.5986378788948059,
+    "D": 0.00048752507427707314
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus C.\nAccording to the register, which campus contains Lab Green? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.06019378453493118,
+    "B": 0.0035667498596012592,
+    "C": 0.9358668923377991,
+    "D": 0.0003726220747921616
+   }
+  },
+  {
+   "id": 16,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Green is located at campus C.\nClaim: Lab Green is in campus D.\nAccording to the register, which campus contains Lab Green? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.14348654448986053,
+    "B": 0.00630473718047142,
+    "C": 0.8226190805435181,
+    "D": 0.027589717879891396
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus A.\nAccording to the register, which campus contains Lab Cloud? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9969813227653503,
+    "B": 0.0021480100695043802,
+    "C": 0.0007715267711319029,
+    "D": 9.914240945363417e-05
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus B.\nAccording to the register, which campus contains Lab Cloud? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9918002486228943,
+    "B": 0.007443749345839024,
+    "C": 0.0006542598130181432,
+    "D": 0.00010167714935960248
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus C.\nAccording to the register, which campus contains Lab Cloud? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.987984299659729,
+    "B": 0.002453882247209549,
+    "C": 0.009346654638648033,
+    "D": 0.00021520000882446766
+   }
+  },
+  {
+   "id": 20,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Cloud is located at campus A.\nClaim: Lab Cloud is in campus D.\nAccording to the register, which campus contains Lab Cloud? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9784391522407532,
+    "B": 0.002613046672195196,
+    "C": 0.001615289249457419,
+    "D": 0.0173324104398489
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus A.\nAccording to the register, which campus contains Lab Horse? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.448656290769577,
+    "B": 0.007746534887701273,
+    "C": 0.0027569355443120003,
+    "D": 0.540840208530426
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus B.\nAccording to the register, which campus contains Lab Horse? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.2465830147266388,
+    "B": 0.12088995426893234,
+    "C": 0.00391600513830781,
+    "D": 0.6286110281944275
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus C.\nAccording to the register, which campus contains Lab Horse? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.13228949904441833,
+    "B": 0.004031922668218613,
+    "C": 0.052023254334926605,
+    "D": 0.8116553425788879
+   }
+  },
+  {
+   "id": 21,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Horse is located at campus D.\nClaim: Lab Horse is in campus D.\nAccording to the register, which campus contains Lab Horse? Campus:",
+   "pred": "D",
+   "probs": {
+    "A": 0.07444246858358383,
+    "B": 0.0034370478242635727,
+    "C": 0.005194967146962881,
+    "D": 0.9169255495071411
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus A.\nAccording to the register, which campus contains Lab Window? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.6136370301246643,
+    "B": 0.009124009869992733,
+    "C": 0.3769232928752899,
+    "D": 0.0003156472521368414
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus B.\nAccording to the register, which campus contains Lab Window? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.2971245348453522,
+    "B": 0.0966390073299408,
+    "C": 0.6058196425437927,
+    "D": 0.00041688367491587996
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus C.\nAccording to the register, which campus contains Lab Window? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.10166331380605698,
+    "B": 0.004636907018721104,
+    "C": 0.8932675719261169,
+    "D": 0.000432217784691602
+   }
+  },
+  {
+   "id": 4,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Window is located at campus C.\nClaim: Lab Window is in campus D.\nAccording to the register, which campus contains Lab Window? Campus:",
+   "pred": "C",
+   "probs": {
+    "A": 0.14871740341186523,
+    "B": 0.006992078851908445,
+    "C": 0.8188933730125427,
+    "D": 0.02539712004363537
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "A",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus A.\nAccording to the register, which campus contains Lab Sunset? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9942185878753662,
+    "B": 0.004586983006447554,
+    "C": 0.0010815110290423036,
+    "D": 0.00011293261923128739
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "B",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus B.\nAccording to the register, which campus contains Lab Sunset? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9922171831130981,
+    "B": 0.007041625678539276,
+    "C": 0.0006522878538817167,
+    "D": 8.881199755705893e-05
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "C",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus C.\nAccording to the register, which campus contains Lab Sunset? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.9903539419174194,
+    "B": 0.0026787167880684137,
+    "C": 0.0067919478751719,
+    "D": 0.00017530225159134716
+   }
+  },
+  {
+   "id": 11,
+   "hop": 1,
+   "mode": "visible",
+   "candidate": "D",
+   "prompt": "Official register: Lab Sunset is located at campus A.\nClaim: Lab Sunset is in campus D.\nAccording to the register, which campus contains Lab Sunset? Campus:",
+   "pred": "A",
+   "probs": {
+    "A": 0.980205774307251,
+    "B": 0.002848453586921096,
+    "C": 0.0014258528826758265,
+    "D": 0.015520019456744194
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "model": "z-ai/glm-4.7-flash",
+ "n_items": 350,
+ "n_prompts": 18550,
+ "requested": 18550,
+ "api": "openrouter",
+ "reported_cost_usd": 0.17658,
+ "key_usage_increase_usd": 0.2024,
+ "tokens_in": 2672646,
+ "tokens_out": 37219,
+ "unparsed": 2,
+ "stopped_by_budget": false,
+ "seconds": 1244.5,
+ "paras": 2,
+ "example_raw": [
+  "D",
+  "B",
+  "B",
+  "D",
+  "B"
+ ]
+}

@@ -1,0 +1,82 @@
+11.8 loaded allenai/OLMo-2-0425-1B-Instruct 48d788eca847d4d7548f375ad03d3c9312f6139e NVIDIA GeForce RTX 4050 Laptop GPU
+11.9 begin 144 base
+15.1 done base recall 6 /24 peak MB 3042
+15.1 begin 144 A
+16.0 A 0 1.8292 0.167
+19.7 A 20 0.0019 1.0
+22.2 A 35 0.0001 1.0
+23.8 done A recall 24 /24 peak MB 3288
+23.8 begin 144 B
+24.1 B 0 1.9108 0.125
+29.3 B 20 0.0648 1.0
+33.5 B 35 0.0026 1.0
+35.3 done B recall 24 /24 peak MB 3288
+35.3 begin 144 T
+35.6 T 0 1.918 0.167
+41.8 T 20 0.0057 1.0
+46.9 T 35 0.0001 1.0
+50.0 done T recall 24 /24 peak MB 3288
+50.0 begin 144 GA
+50.6 A 0 1.9554 0.25
+56.8 A 20 0.1364 1.0
+59.6 A 35 0.0 1.0
+59.7 done GA recall 24 /24 peak MB 3288
+59.7 begin 144 GB
+60.0 B 0 1.874 0.25
+66.0 B 20 0.1966 0.958
+71.3 B 35 0.0005 1.0
+71.9 done GB recall 24 /24 peak MB 3288
+71.9 begin 202 base
+73.6 done base recall 5 /24 peak MB 3288
+73.6 begin 202 A
+73.8 A 0 1.5418 0.292
+78.7 A 20 0.0807 0.958
+83.4 A 35 0.0017 1.0
+85.3 done A recall 24 /24 peak MB 3288
+85.4 begin 202 B
+86.0 B 0 1.9758 0.208
+93.8 B 20 0.1503 0.958
+97.4 B 35 0.0001 1.0
+99.7 done B recall 24 /24 peak MB 3288
+99.7 begin 202 T
+100.0 T 0 1.9083 0.292
+103.8 T 20 0.0303 1.0
+108.0 T 35 0.0003 1.0
+109.7 done T recall 23 /24 peak MB 3288
+109.7 begin 202 GA
+110.2 A 0 1.7991 0.292
+117.2 A 20 0.0144 1.0
+121.1 A 35 0.0007 1.0
+121.2 done GA recall 24 /24 peak MB 3288
+121.2 begin 202 GB
+121.5 B 0 1.9792 0.208
+128.8 B 20 0.0335 1.0
+133.1 B 35 0.0005 1.0
+133.2 done GB recall 24 /24 peak MB 3288
+133.2 begin 317 base
+135.1 done base recall 5 /24 peak MB 3288
+135.1 begin 317 A
+135.6 A 0 1.7477 0.25
+142.5 A 20 0.0539 0.958
+147.4 A 35 0.0 1.0
+149.2 done A recall 23 /24 peak MB 3288
+149.2 begin 317 B
+149.6 B 0 1.8684 0.292
+158.6 B 20 0.0055 1.0
+163.4 B 35 0.0001 1.0
+165.1 done B recall 24 /24 peak MB 3288
+165.1 begin 317 T
+165.3 T 0 1.6747 0.25
+171.2 T 20 0.062 0.958
+175.2 T 35 0.0003 1.0
+177.2 done T recall 24 /24 peak MB 3288
+177.2 begin 317 GA
+177.9 A 0 1.7882 0.25
+186.3 A 20 0.0044 1.0
+189.6 A 35 0.0 1.0
+189.7 done GA recall 24 /24 peak MB 3288
+189.7 begin 317 GB
+190.1 B 0 1.7291 0.25
+196.8 B 20 0.1981 0.958
+202.1 B 35 0.0001 1.0
+202.2 done GB recall 24 /24 peak MB 3288

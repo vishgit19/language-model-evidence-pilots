@@ -1,0 +1,8 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "split": "dev",
+ "n_items": 3,
+ "n_prompts": 144,
+ "seconds": 19.8,
+ "torch": "2.7.1+cu126"
+}

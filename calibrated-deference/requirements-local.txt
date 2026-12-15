@@ -1,0 +1,10 @@
+torch>=2.1
+transformers>=4.48,<5
+accelerate
+datasets
+safetensors
+scikit-learn
+numpy
+pandas
+matplotlib
+requests

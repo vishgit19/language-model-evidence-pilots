@@ -1,0 +1,8 @@
+{
+ "model": "allenai/OLMo-2-0425-1B-Instruct",
+ "split": "dev",
+ "n_items": 100,
+ "n_prompts": 4800,
+ "seconds": 368.0,
+ "torch": "2.7.1+cu126"
+}

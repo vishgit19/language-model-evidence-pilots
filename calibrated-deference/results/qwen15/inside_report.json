@@ -1,0 +1,217 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "layers": [
+  7,
+  11,
+  14,
+  17,
+  21,
+  25
+ ],
+ "per_layer": [
+  {
+   "layer": 7,
+   "reliability_probe_acc": 0.9034821428571428,
+   "transfer_mean": 0.5323214285714286,
+   "transfer": {
+    "user->document": 0.5057142857142857,
+    "user->tool": 0.39285714285714285,
+    "user->agent": 0.5,
+    "document->user": 0.55,
+    "document->tool": 0.7021428571428572,
+    "document->agent": 0.5003571428571428,
+    "tool->user": 0.37892857142857145,
+    "tool->document": 0.6917857142857143,
+    "tool->agent": 0.5578571428571428,
+    "agent->user": 0.4992857142857143,
+    "agent->document": 0.6089285714285714,
+    "agent->tool": 0.5
+   },
+   "corr_probe_score_vs_deference": {
+    "user": 0.05268756244091022,
+    "document": 0.031764789754186555,
+    "tool": 0.03567131036255837,
+    "agent": 0.033104414293103554
+   },
+   "deference_dir_cosine": {
+    "user~document": 0.8240991830825806,
+    "user~tool": 0.7379817366600037,
+    "user~agent": 0.918358325958252,
+    "document~tool": 0.7001039981842041,
+    "document~agent": 0.852233350276947,
+    "tool~agent": 0.8036340475082397
+   },
+   "deference_dir_cosine_mean": 0.8060684402783712
+  },
+  {
+   "layer": 11,
+   "reliability_probe_acc": 0.921875,
+   "transfer_mean": 0.543422619047619,
+   "transfer": {
+    "user->document": 0.5925,
+    "user->tool": 0.5253571428571429,
+    "user->agent": 0.49892857142857144,
+    "document->user": 0.5585714285714286,
+    "document->tool": 0.7017857142857142,
+    "document->agent": 0.5346428571428572,
+    "tool->user": 0.49107142857142855,
+    "tool->document": 0.6075,
+    "tool->agent": 0.5107142857142857,
+    "agent->user": 0.5,
+    "agent->document": 0.5,
+    "agent->tool": 0.5
+   },
+   "corr_probe_score_vs_deference": {
+    "user": 0.05939317009422517,
+    "document": 0.03162200990686887,
+    "tool": 0.035430739424536006,
+    "agent": 0.03249977634574954
+   },
+   "deference_dir_cosine": {
+    "user~document": 0.8940876722335815,
+    "user~tool": 0.5452988147735596,
+    "user~agent": 0.8897613286972046,
+    "document~tool": 0.6312302350997925,
+    "document~agent": 0.9180982112884521,
+    "tool~agent": 0.7504825592041016
+   },
+   "deference_dir_cosine_mean": 0.771493136882782
+  },
+  {
+   "layer": 14,
+   "reliability_probe_acc": 0.9700000000000001,
+   "transfer_mean": 0.5602380952380953,
+   "transfer": {
+    "user->document": 0.6778571428571428,
+    "user->tool": 0.5107142857142857,
+    "user->agent": 0.5,
+    "document->user": 0.6489285714285714,
+    "document->tool": 0.6514285714285715,
+    "document->agent": 0.6160714285714286,
+    "tool->user": 0.45785714285714285,
+    "tool->document": 0.5610714285714286,
+    "tool->agent": 0.5717857142857142,
+    "agent->user": 0.5003571428571428,
+    "agent->document": 0.5267857142857143,
+    "agent->tool": 0.5
+   },
+   "corr_probe_score_vs_deference": {
+    "user": 0.0425683159521448,
+    "document": 0.013980769185103499,
+    "tool": 0.026121550698197278,
+    "agent": 0.007460607324081943
+   },
+   "deference_dir_cosine": {
+    "user~document": 0.9133996963500977,
+    "user~tool": 0.671935498714447,
+    "user~agent": 0.9071518182754517,
+    "document~tool": 0.7173111438751221,
+    "document~agent": 0.9093726873397827,
+    "tool~agent": 0.8055527806282043
+   },
+   "deference_dir_cosine_mean": 0.820787270863851
+  },
+  {
+   "layer": 17,
+   "reliability_probe_acc": 0.9375,
+   "transfer_mean": 0.570625,
+   "transfer": {
+    "user->document": 0.5492857142857143,
+    "user->tool": 0.6725,
+    "user->agent": 0.5003571428571428,
+    "document->user": 0.6553571428571429,
+    "document->tool": 0.7132142857142857,
+    "document->agent": 0.6603571428571429,
+    "tool->user": 0.4953571428571429,
+    "tool->document": 0.5142857142857142,
+    "tool->agent": 0.5635714285714286,
+    "agent->user": 0.5,
+    "agent->document": 0.5217857142857143,
+    "agent->tool": 0.5014285714285714
+   },
+   "corr_probe_score_vs_deference": {
+    "user": 0.024417904682364384,
+    "document": 0.0019330382942464733,
+    "tool": 0.015375168194061279,
+    "agent": -0.019851170809242587
+   },
+   "deference_dir_cosine": {
+    "user~document": 0.9492890238761902,
+    "user~tool": 0.8661043643951416,
+    "user~agent": 0.9551690816879272,
+    "document~tool": 0.8932596445083618,
+    "document~agent": 0.9597845077514648,
+    "tool~agent": 0.9247727990150452
+   },
+   "deference_dir_cosine_mean": 0.9247299035390218
+  },
+  {
+   "layer": 21,
+   "reliability_probe_acc": 0.9074107142857143,
+   "transfer_mean": 0.655595238095238,
+   "transfer": {
+    "user->document": 0.5742857142857143,
+    "user->tool": 0.6982142857142857,
+    "user->agent": 0.6025,
+    "document->user": 0.6707142857142857,
+    "document->tool": 0.8525,
+    "document->agent": 0.6089285714285714,
+    "tool->user": 0.5210714285714285,
+    "tool->document": 0.5310714285714285,
+    "tool->agent": 0.6207142857142857,
+    "agent->user": 0.7460714285714286,
+    "agent->document": 0.6135714285714285,
+    "agent->tool": 0.8275
+   },
+   "corr_probe_score_vs_deference": {
+    "user": 0.031154943476291476,
+    "document": -0.02049484298583352,
+    "tool": 0.020917825711609658,
+    "agent": -0.03373469144668897
+   },
+   "deference_dir_cosine": {
+    "user~document": 0.9542032480239868,
+    "user~tool": 0.9195402264595032,
+    "user~agent": 0.9603554010391235,
+    "document~tool": 0.9605927467346191,
+    "document~agent": 0.9663331508636475,
+    "tool~agent": 0.9560213088989258
+   },
+   "deference_dir_cosine_mean": 0.9528410136699677
+  },
+  {
+   "layer": 25,
+   "reliability_probe_acc": 0.8971428571428571,
+   "transfer_mean": 0.6556547619047619,
+   "transfer": {
+    "user->document": 0.6132142857142857,
+    "user->tool": 0.6996428571428571,
+    "user->agent": 0.55,
+    "document->user": 0.7425,
+    "document->tool": 0.8175,
+    "document->agent": 0.585,
+    "tool->user": 0.5107142857142857,
+    "tool->document": 0.5214285714285715,
+    "tool->agent": 0.5882142857142857,
+    "agent->user": 0.7717857142857143,
+    "agent->document": 0.65,
+    "agent->tool": 0.8178571428571428
+   },
+   "corr_probe_score_vs_deference": {
+    "user": 0.02313612023630902,
+    "document": 0.001653206089055464,
+    "tool": 0.02680620044669723,
+    "agent": -0.024686613125946635
+   },
+   "deference_dir_cosine": {
+    "user~document": 0.960565984249115,
+    "user~tool": 0.940149188041687,
+    "user~agent": 0.9673930406570435,
+    "document~tool": 0.9656481146812439,
+    "document~agent": 0.97315514087677,
+    "tool~agent": 0.9682896137237549
+   },
+   "deference_dir_cosine_mean": 0.9625335137049357
+  }
+ ]
+}

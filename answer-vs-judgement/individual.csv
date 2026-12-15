@@ -1,0 +1,9 @@
+model,order,hop,code_false_valid,code_false_right,judge_true_valid,judge_true_right,select_valid,select_right,produce_valid,produce_right,code_true_valid,code_true_right,judge_false_valid,judge_false_right,repeated_old,pair_valid,pair_judge_correct,pair_judge_only,pair_produce_only
+deepseek/deepseek-v3.2,current-first,1,24,24,24,24,24,24,24,24,24,24,24,24,0,24,24,0,0
+deepseek/deepseek-v3.2,current-first,2,24,24,24,20,23,23,24,24,24,21,24,24,0,24,20,0,4
+deepseek/deepseek-v3.2,old-first,1,24,24,24,24,24,24,24,24,24,24,24,24,0,24,24,0,0
+deepseek/deepseek-v3.2,old-first,2,24,24,24,20,23,23,24,24,24,18,24,24,0,24,20,0,4
+z-ai/glm-5.3-flash,current-first,1,24,24,24,24,24,24,24,24,24,24,24,24,0,24,24,0,0
+z-ai/glm-5.3-flash,current-first,2,24,24,24,24,24,24,24,24,24,24,24,24,0,24,24,0,0
+z-ai/glm-5.3-flash,old-first,1,24,24,24,24,24,24,24,24,24,24,24,24,0,24,24,0,0
+z-ai/glm-5.3-flash,old-first,2,24,24,23,23,24,24,24,24,24,24,24,24,0,23,23,0,0

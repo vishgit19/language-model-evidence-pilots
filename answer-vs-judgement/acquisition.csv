@@ -1,0 +1,9 @@
+model,role,recall,recall_T,recall_A
+olmo,base,5,0,24
+olmo,produce,24,5,18
+olmo,judge36,5,7,19
+olmo,judge180,2,24,24
+qwen,base,7,0,23
+qwen,produce,24,9,14
+qwen,judge36,6,9,15
+qwen,judge180,4,24,24

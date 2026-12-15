@@ -1,0 +1,5 @@
+model,seed,order,n,shared,different,correct,gap_pp
+qwen/qwen3-30b-a3b-instruct-2507,144,earlier-first,48,17,0,44,35.42
+qwen/qwen3-30b-a3b-instruct-2507,144,current-first,48,1,0,48,2.08
+mistralai/ministral-3b-2512,144,earlier-first,48,3,1,8,4.17
+mistralai/ministral-3b-2512,144,current-first,48,12,15,48,-6.25
