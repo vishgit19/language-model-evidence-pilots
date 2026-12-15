@@ -32,3 +32,5 @@ OpenRouter models are pinned by model ID. Requests use temperature zero and are 
 To rerun on a clean copy without the api folder, first run python hosted.py --dry and then python hosted.py. The script accepts an environment variable or hidden terminal input. It has a conservative stop on reported cost and attempts. Do not share tokens or enter them into scripts. The first two GLM configuration attempts returned HTTP 400 before any valid response. They are present only in the attempts ledger. The rate limits and max prices in the script describe this pilot. Answer parsing is strict.
 
 PLAN.md records the initial goal. The 180-step judgement fit and alphabet/name controls were added after seeing the initial acquisition and baseline failures. The follow-up control uses the same item seed 619 and a second seed 821. These are exploratory checks for a decision, not a claim of publication priority.
+
+[Five-set follow-up with first-token scoring, code and saved results](five-set-rerun/README.md)
